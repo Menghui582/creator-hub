@@ -1,0 +1,1156 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+<meta name="theme-color" content="#0f0c29">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="自媒体工作台">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="manifest" href="data:application/manifest+json;base64,eyJuYW1lIjoi6Ieq5aqS5L2T5bel5L2c5Y+wIiwic2hvcnRfbmFtZSI6IkNyZWF0b3IgSHViIiwiZGVzY3JpcHRpb24iOiLoh6rlqpLkvZPliJvkvZzlhajmtYHnqIvlt6XkvZzlj7AiLCJzdGFydF91cmwiOiIvIiwiZGlzcGxheSI6InN0YW5kYWxvbmUiLCJvcmllbnRhdGlvbiI6ImFueSIsImJhY2tncm91bmRfY29sb3IiOiIjMGYwYzI5IiwidGhlbWVfY29sb3IiOiIjMGYwYzI5IiwiaWNvbnMiOlt7InNyYyI6ImRhdGE6aW1hZ2UvcG5nO2Jhc2U2NCxpVkJPUncwS0dnb0FBQUFOU1VoRVVnQUFBTUFBQUFEQUNBWUFBQUJTM0d3SEFBQVN1a2xFUVZSNG5PMmRlN1FWMVgzSHYzUE91ZmRjSGlMV0szQ05LZklRYlh6VnRwSkZhbjN3REtLQkdEUVAyOVYySmF0UnJsWkIxTlRFbFNZck1hdW1tdG9rTlE4amlrb0ZRMGtNSnMxcTEzSTE3ZEpFQkRSZGxpUVNCVUtEb0JYa2NybVA4NWorY2U1dzVzeVoyYlAzdlBlYzcvZXZlMkIrKy9mYiszeCsrN2RuejVrWmdLSW9pcUlvaXFJb2lrcE1uN2hyMUV3N2hrNldrWFlBZWRJbjc2eVlBR0FDZ05IazJyU1A4dGpmcHR0bjIzRk9tK2J4amIvV2ZhN003eTRDY1JBRDZJYmJLNllZNUhqaEY5azgrbGttaG9vNFdCSzZjVzBEZUZkd25aOVRoTC9kQmxoL054TkNKQTZPaDI1Y1cya1NweW44VHB2SFBzTmtjSW9EWXRPcTJ5cW1FN0M4d08rMGVmelRUQWFBQ1lCVmF4enIrUTZBMzJyYnNubmlycDZPNWFBak85Ni9abXltQnp5aDdCVDRuWEZ0K0ZSbkpVTkhkYlovalcyYkVpRDhYdjFINXlSQ1IzU3lmN1hmdHFYdFlNTGZZdlBQZCtZN0VYTGR1ZjdWWXpzNWhEOFEvSFkvVDk2UnowVElaYWR1V3UyeHhuZCtKdnd0OHZOakF0aDRlNzRTSVZlZHVlbldxdW41WlRzL0UvNFd5Y0J2dDltNE5oK0prSXRPM0hScmRXeXBRL2lUZ044K0hwdHVHNmMxUTRXMEF3Z3J3dTlsRXovOEFIRGQvVVBORHhwSzIrdzlBVDVBK050c2tvSGZhZlBVYXYycWdaWVZnUENMYk5LQkh3Qldma1cvYXFCVnh0NThTOVdVK3JLZG53bC9pK0tBMzJuejNWdjFxQWJhVkFEQ3J3LzhKb0FQUGFCSE5kQWlBUWkvWHZCYm4zVklna3lYcVp0dmFhejFDYi9JSnB2d08zMyt5MTluYzBtVTJRcEErR1ZzOUlBZkJuRE5WN05aRFRLWkFJUmZ4a1lmK0sxalB2aTE0NWxMZ3N3bEFPR1hzZEVQZnF2ZHJDVkJwaEtBOE12WTZBdS9kY3lLcjJjbkNUSnhZbUtCRHhEK3ZNUHZqUFA3cThhbnltRHFGWUR3MjQ0UjJ1UVBmZ0JZL2svcFZvTlVFNER3MjQ0UjJ1UVRmc3RtK1lQcEpVRnFDVUQ0YmNjSWJmSU52Mlh6Z1cra2t3U3BKQURodHgwanRPa00rSzIvMDBpQ1ZKZEFoRjlrMDFud3U5a2tvY1FUZ0Z1ZE1qYWRDLy9WMzB5MkNpU2FBSVJmeHFaejRiZDAxYmVTUzRMRUVvRHd5OWdRZnV0elVrbVFTQUlRZmhrYnd1OGNqMlhmSG93OUNXSlBBTUl2WTBQNHZjWmoyVVB4SmtFaUZZRHdpMndJdjk5NHhLbFlFNEIzY2hIK0tPQy84anZ4VllIWUVvRHdFLzRvNExlT2lTc0pZa2tBd2svNG80VGYrdmVsRDBlZkJMRWtBT0VYMlJEK0lQREh0UWFLUEFINDBDcVJEZUVQQy8vU2RkRldnVWdUZ1BDTGJBaC82SmwvN1BQN0kweUNlRTZDQ1QvaGp3bCtwMDFZUlpZQWZFcXpsdzNoandQK0pZOUVVd1VpU1FEQzcyVkQrT09BMy9LNTVOSHdTUkRkRW9qd0UvNEU0WTlLb1JPQXJ5VnlzeUg4aWNCdm1GaTgvbGlvS2hDK0FoQit3cDhTL0ZHY0JJUktBTDZOa2ZCbkFmN0Zqd1d2QXFFU2dQRGJiUWgvS2pPL3N3MUZCVTRBdm9UYWJrUDQwNFovMGVQQnFrQzRjd0RDVC9qYmJGS1krUjN4cUNoUUF2U3ZycGlFSDRTL3pTWTkrRTBBQzU5UXJ3TEJLZ0RoSi94dE51bkNIN1FLS0NkQS81ckcycC93aStPUzhVUDR4VDZEd0w5Z2cxb1ZDRlFCQ0w4NExoay9oRi9zTXdqOHpqaGxwSlFBL1dzODl2MEpmNHNJZjJ1N1NjT3ZVZ1dVRW9Ed2krT1M4VVA0eFQ0am1ma1ZLb0g2RW9qd3V4NHY0NGZ3aTMxR0JiLzA5QStGQkZpMXhySDFTZmhiUlBoYjIwMGIvdmxQeWkyRDVDc0E0WGM5WHNZUDRSZjdqSHptZC82ZlFPcm5BSVMvUllTL3RkMnN3Qys3REpKS2dGVzNqZTMrRVA0V0VmN1dkak1GdjJIaWlvMER2bmtnbFFDRXYvVjRHVCtFWCt3emJ2aGxKYmNFSXZ3dEl2eXQ3V1lWZnBrTFk3NEpjT1BhU3JORndrLzROWVAvOGszaVpaRFNMaERoRi9zaC9HS2ZxY3o4UGxWQWVnbEUrTVYrQ0wvWVp4YmhCM3dTNE1hMWpZdGZoRi9zaC9DTGZhWUp2d25nc3FlOGwwSGlDa0Q0Q2IvbThOcy91MG1ZQUlSZjdJZndpMzFtSFg1QTVoeUE4Qk4remVIM1hQOUFrQUEzM081MzN5L2hiL1ZKK0YzYmxiU0pGWDREdUhTeiszbUFkd1VnL0lRL0ovQ0xWQkw5WnlmQlAybThnUmw5Qm1aT00zRDZxUVdjZWhMd095Y1pHRmMyMEYwQ1NrVmdhQlFZR2pGeGZBUjQ1N2lKdlcrYTJQdFdIWHNPMWZHYi8ydjRJUHhxTmtuQjMrWm5USjRKMEFud1Q1MXM0SS9QTGVDaTJVWE1tR2I0VFJhWVVBWW1sSzJqREp3L0hRQ0tBQm9KOGVLdjYzaGhkdzMvdmIrT2FrMGUvaW1URER6NDUyVWY3MDBkR1RMeEY0OE1oNGIvMGxsRjNIR0Z2Ti9uOTlYdytXZEhYSDNxQ0QvZ1V3SHlDdis1Wnhhd2JHNFJGOHdzK0VJdnE1UEhHMWh3ZmhFTHppOWlZTmpFajErdTRWOS9Yc003eDAySk9BTTRqSERtRCt0VFYvZ0JVUUxrRVA1MzlScTRma0VKRjh5STlmM2dPS25Id01yM2xyRDhqMHI0MGN0VnJQL1BhclR3VyswNDdHT0YzOE9uTnZCNzlObVZoRS9lYVh2MlR3N2dOd0FzblZ2RUYvNnlPM2I0N2VvcUF2UE9Lc3F0K1JVVitacGZWcHJDYndLNFpFdjdUcEQ0SENBSDhKZTdnUDdsWGZpRDJjbUI3eVh2TVF5UUFtbkEzK0pmTC9pOTVKb0FlWUYvNGpnRGQzNjRDek9taGYyMncwdTgyeE04UHNJdjhPT0UzK1ZHR2ZkcE1RZnc5M1FEZDF5bkEvd1J0ZHZtaC9EN3dRLzQvUlpJVS9nTkFEZXY2TUxNdnZUaGI1SE1seTJwS1BiNWcwaG4rTjFTd1BzY1FGUDRBZUNxZVVWY09EUDRtdDhFOEl2OWRieTBwNDVYRDlSeDhJaUpnV0VUbzdYR2RZQ0o0NEFKUFFiNlRqRXdwNitBczZZWm1ONWJRRkhrTWtMNDIrSU5BSCs0MmdNOTRYY1phL2R6QUkzaFArTTBBeXYvUkh4NXcwc21nSis4VXNQbW45Wnc4SjI2YTJ3REl5WUdSZ0FUSmw0OUNQemtGelVBd1BpeWdibXpDbGh3YmhIbm5PN0lCTUtmU2ZnQmxRdGhRWUpJNFNMWG55MHNpV2RpRHgwK1p1S0JaNnJZdGIvZXVsNlUrYklCREk2YWVIWlhEYy91cXVITUtRVmNlM0VSYzJjVkhYM0pHUHhCWXNnUi9JRHNoYkFnUWFRQS93VXpDemgzdWpyOUJ3NmIrUHltQ3Q0K1pnYUMzeG5uNjIvV2NlOFA2NWc5dFlhckx5cjZ3aC82SENEc2IzdFUvRHI4NkFTLzJ6aTdKNENHOE1NQXJyeTRDRlVOamdCZi9HNTA4TnZ0ZHgrcTQvNGYxNzIvYkpmUHlpTDhnZUVIQkx0QXVzRS83UlFENXdlNHl2dlF2MVh3NXRIbzRXOGVrMkg0QXk2QmdIekFEM2drZ0c3d0E4RGNzOVhoLzltcmRUejN5MkJyL2tqaER3UWk0VmVHMzZYUGNqZkVaQngrQUxoNGp2cnk1K2x0TlQzaGg4Y1lLc0lmZUJta0tmeHUvVzFMZ0UvY05lcjVIb0Nzd2wvdUFzNVV2T0s3KzBBZHU5K29DV05MQ3Y0Z0lOcnQzZHFOQTM2aFQ1R2ZETUUvYit2UkZ2TzJCSGpvbm01REtZZ00zTVk0bzYrQWd1Sk0rdHl2M1BmNVU0RS94SExFclYwcCtBTldIbGVmUWovWmdSOEc4UHhWazFvaUYvd1lUcWJCOU9FM0RlQjNUMVAvTm4vNTI3cG5iRm1IZi9JNEExcy9QbDdkTUNMcENyK2JQSDRNSjlOZ051QUhnTk1tcTFGVXFRS3ZINnhyQ1gvYTBobCtxWE1BdTNTQUh3QjZKNm1SOU1ZUkV6VXpPL0JIY1ZVNEZXa09QeUM2RHFBSi9EQ0FDVDBlbmZEUTRJaS9IOEx2SXgzaGR4bHI5K3NBR3NGdkF1aFcvTzNic1dHeEg4THZvNXpBRHlnOUhEZWI4QU5BcWFoRzBsREZKUHhCbFNQNEFaOExZVHJBRHdPbzFyMVdlTzdxNlRMYzR4TEdhVDhtV3ZpMVNRYk40WGNiWjg5ZElGM2dCNERSaW1zdlBEV3hoL0FIVWQ3Z0IzeC9DNVI5K0UwMGZ0R3BvZ2s5QnVFUHFoekJEd2p2QjlBRGZoakFXNjFYdDMwMTdXUUR4UUpRcTJjRWZzV2I0NDhNbWZqWXhpSC9NZlM1Z2YzeTZTWGNkWW44b3hFdGFRdS95emo3UHhWQ01RaC9tK2lmMG54SU1RRzZTOENNS1FVdDRUL1JobzlQUC9pRFNtZjQzVWJhL3cweEdZY2ZBUGErcVE3UjJYMkZUTUFmQlA4bzRIY2JkeW5sQ0g3QUl3SFdmYTVzNkFLL0NlQzFnelVvYmdUaGZYT2FYZGNKZmorZnNjSVB2ZUYvWWVuSmJiMzJ2UjlBSmdqL3dPTjlPY1Z3QmRoenlQYnJUZ25ObVZiQTdLbUY5T0VQdlJ6eGFIZnMvNktEMytaWFEvaTkrdXg3RzFYVzRiZjB3bTYxQkFDQTVYOW91NG1tQStFUHNndVZKL2lCd0QrR3N4MmpHRVFjOE1NQW5uL1Zkbk9McE9iTkxtTGU3Q0xTaGovUWRtZ0s4TU9yLzdKK1VvUmY2UnhBSmdqL3dKTjlKOWVCd3laK3ZrKzlDdHd3djRUZWlRYmhEK0JmZC9nQnlkZWtaaDErNisrdE82cWlucmhxWXRuQTNjdTdNWG1DUjF3dWNickc1bUp6MW1rRjNENi9PMXI0N1NMODh2Qjc5TnN6QVI3OWJOblFDWDRBMkxtbmpsZjJxMWVCTTA0eDhPVnJ5emhuV2lFUytNL3NMZUJ2Rm5ianZoVmxuRE8xSVBIRktZZWNEdnhXT3lwK01nTC90aVh0TzBDQTRsc2kvUU5QLzFXa0QvOUhCZmQrdEt6OGVNUlRKeHI0NGpWbC9QdXVLamJ2cU9MZ1VWTUovdkhkd0h1bkY3SG9uQkxPNjNOeExndUlwRUxESDlhdlJ2Q0w1UDlMZW8zZ0I0QjliNW5ZK05NcVB2WSs5UWZrR2dhdzZEMGxMUHk5RWw0NVVNZjJ2VFg4NmxBZGJ4dzFNVEJpb21JOUhib01uRlEyMERmWndKd3BCWnc5cFlDWnZRV1V2Skl1WXZpZGJTY0Z2OTNlMTArRzRCZjFWZXJodUNjYXlUajgxdWN0MjZ0NHo3c0srUDBBendrRkdvbHczdWtGbk9kOHluTklaUTcrUUVzdkNUOVpnMS9RVCtFM3ZQN3V4a3R4ZFlJZkJtQ2F3SDAvR3NYdWcrcm5BM0ZKREVpQUJ0T0EzMnBYNUNlRDhMKzQySDM5RDhoY0NBc1NSSXJ3V3pwZUFiN3dkQVcvVnJ4Q0hJZjg0STk5TGU3MDAwSHcrMGxxRzFRcGlBekFiL2tjR0RaeDk1WlJ2TGduL1NRQUVCbjhkbnNnR1B4dDR5eWh2TUVQU0NUQVk1OFpXd1pwQnI5bE0xSUJ2dlRNS05ZL1YwRkYvV0p4ZEJMQkgzQUpCQ1FIdjkyK3pVK0c0UmN0ZndDWkNpQWJSQWJodDQ0eFllSjdPNnRZdTJrRUwvOG11V293V2dQKzYvVnE5UENQS1ZINDdYNDFnVjltYk5YMkNqV0UzOTd1dnNOMS9PMFBSbkRoR1FXc3VLZ0xGNzY3RUlZL1R3Mk1tSGhtVnhVLytKOHFqb3hJWHJCU1ZCVHdCL0tyRWZ3eS9aTktnTWMvWFRiKzlKNWhVMmY0N2NlOHZMK09sLzUzQkgwbkc3anNyQ0l1bmxIRXJONXdXNTd2REp2NDJiNGFudHRUdzg3ZjFsQ3R3d1dRY092VkZvV0ZQMnptYXdELzlrWGk1WS9UVEtqcjd4azJoVTZoQi94ZU5wUEdHWmd6dFlCWnZRYmVmVW9CdlJNTm5EckJ3TGd1b0x0a29GUm9QRS9vK0dqamhYaEhoa3pzZWR2RWEyL1g4ZHJiZGV3OVhFZkw0aW9JL0ZIOHZFRVZma21vZEp6NVpSSkFjUW5rNFJSNncyK2lNWU52MjF2RHRyMStOdEc4bVlYd3QzNXV0d201N0pHYzJwVUs0ZlZmR2xzRzVReCtFVlNFMzhPSHJlMHN3cjk5b2Yvc0QwanVBcDBJMHVrVWhKL3dTOXBrYk9hM3BIYm1SL2dKdjYzdHJNTGZFcXVQbEJKZ3c2ZDZUcmdtL0szdEVuNkp1SVEyMGNHL1EzTDVBNmhXZ0RFUi90WjJDYjlFWEVLYjVHZCtsNURrOWRHL2EyNkpFbjZQejRUZjFXZTdUYlR3cTh6K1FNQUtJQXlDOEJQK3RHYitBTk41b0FvQUFCKzVWM3hoalBERDhjVVIvcmpoMzdGQWJmWUh3bFFBWnhDRW4vQnJOUE5IWUFwODVNdnRGOFlJUHh4ZkhPRlBBdjRnc3o4UXNnSVFmckZQd3A4TS9DMnhLeXBVQlFDQUQvOTk0MXlBOEFPRVgyUVRIL3c3QTg3K1FOaHpBRFNESVB3ZTdVcmFFSDRnQ1B4aGIrNEpYUUVBNExyN2hwcFJFSDdDbnlEOE8rZFBEc1Z3dEErK0lmeUVYNU9aMzlGa2VGMTMvNUR2SFdPRVh4d240VmVEUCt6czczUWZXdGZlUDJRU2Zqa2J3ZytrRFQ4UXd4SUlJUHlFWHkzT3BKYzlka1ZhQVFCZzVWZWFWUUFnL0lSZkhHY1ErS09hL1oyaFJLYVYvOURZRlNMODRqZ0pmN3J3QTFFdmdXd2kvT0k0Q1grQVpVOE0wM1VzRlFBQVB2UkE4OW9BNFcrTmsvQUhnMy9uRmRITy9rQ01GV0R6TGVNTWdQQVRmaUNyOER0RGkwWFgvT05ZSlNEOGhEOWo4QU14Vm9BV0VYN0NIeEQrbHY3RW9OZ3JBQUJjODlXeHE4U0VuL0Fyd3Y5U2pMTy96WDM4K3VEWGpwL29IZUVINFcrelNSNStJS2tsRUlBdE40MDNBTUpQK04xczBvSGZGa1p5V3ZGMWowcEErSnZIeVBvaC9LR1ZXQVd3OUwxK2wwcEErSnZIeVBvaC9KRW84UVFBQ0QvaEI5emdUME9wSk1EM1Z6V3FBT0czSFNQcko4ZndKejM3ajdsUFQ4c2ZQTjcrV0JYQ1QvZ1RWS29KQUFBZitJYnM5aWpoSi96Uks1VWxrRjFQM3lDelBVcjRDWDg4U3IwQzJIWDFOeHZWZ1BCNytMQzFyVHY4YVlOdktSTkIySFhWdDVwTElzSlArT05XNmtzZ3A3YitsYlZEUlBnSmYvektWREIyTGZ2MllHUDBDRC9oajFHWkM4aXVaUThObmhoRndpOXBRL2lWbE1tZ25McnlPODFFSVB4NndSL256U3hSS0hQbkFHNzY0Y2NuTkFhUjhCUCtpSlg1QU8xYStyQkhKU0Q4cmo3YmJRaS9VMW9FNmRUU2RZTyt6eUVsL09uQUgvVnplK0tXVnNIYTlmNTFnNTdQSVNYOGhGOVcyZ1hzMUpKSEJrM0NMN0xSNTBHMWFVamJ3TzFhOHFoMXpZRHdFMzQxYVIyOFU0dlhIMU02U1NiOENBeS83dUJieWtVbm5GcjgyREgvbDNVUS9rRHdoM2toWFJhVnE4NDR0ZWp4UmtVZy9PSTRaZndFZlE5djFwWExUam0xOElubTBvandRd24rdklKdktkZWRjMnJCaG1NdEhCSitiejg3RnVZYmZFc2QwVW1uRm13NFpoSis5Mk02Qlh4TEhkVlpOODEvMG42ZTBKbndiKzh3Nk8zcTJJNjc2WXFOQTQxazZBRDR0eS9xWE9qdDRpQjQ2UEpOQTJiZTRIOXhNYUYzaWdNaW9jdWVHdkIrLzNIRzRTZjBZbkZ3QXVqU3plNUxwU3pBdjIwSmdWY1JCeXRDWGJLbGtSaEp3UC9DVW9KTzVVRHp0aDQxL1kraUtJcWlLSXFpcU1qMC93QzZ4Y2JyR2ZxdUFBQUFBRWxGVGtTdVFtQ0MiLCJzaXplcyI6IjE5MngxOTIiLCJ0eXBlIjoiaW1hZ2UvcG5nIiwicHVycG9zZSI6ImFueSBtYXNrYWJsZSJ9XX0=">
+<meta name="mobile-web-app-capable" content="yes">
+<title>自媒体工作台 · Creator Hub</title>
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/dist/echarts.min.js"></script>
+<script>
+// PWA Service Worker - 简单离线缓存
+if('serviceWorker' in navigator){
+  navigator.serviceWorker.register('data:text/javascript;base64,'+btoa(
+    'const C="creator-hub-v1";self.addEventListener("install",e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(["/"])));self.skipWaiting()});self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n!==C).map(n=>caches.delete(n)))));self.clients.claim()});self.addEventListener("fetch",e=>{e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request)))})'
+  )).catch(()=>{});
+}
+</script>
+<style>
+  :root{
+    --bg1:#0f0c29; --bg2:#302b63; --bg3:#24243e;
+    --panel:rgba(255,255,255,0.04); --panel-solid:#1a1830;
+    --border:rgba(255,255,255,0.08); --text:#e8e8f0;
+    --text-dim:#9a98b0; --text-mute:#6b6a82;
+    --primary:#7c5cff; --primary-2:#a78bfa;
+    --cyan:#22d3ee; --pink:#f472b6; --green:#34d399; --orange:#fb923c; --red:#f87171; --yellow:#fbbf24;
+    --grad:linear-gradient(135deg,#7c5cff 0%,#22d3ee 100%);
+    --grad-warm:linear-gradient(135deg,#f472b6 0%,#fb923c 100%);
+    --radius:16px; --sb-w:240px; --tb-h:62px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+  html,body{height:100%}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif;
+    background:linear-gradient(135deg,var(--bg1) 0%,var(--bg2) 50%,var(--bg3) 100%);
+    background-attachment:fixed; color:var(--text); font-size:14px; line-height:1.5;
+    overflow:hidden; -webkit-font-smoothing:antialiased;
+  }
+  button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+  input,textarea,select{font-family:inherit;color:inherit}
+  ::-webkit-scrollbar{width:6px;height:6px}
+  ::-webkit-scrollbar-thumb{background:rgba(255,255,255,0.1);border-radius:3px}
+  .app{display:grid;grid-template-columns:var(--sb-w) 1fr;height:100vh;height:100dvh}
+  .sidebar{background:rgba(15,12,41,0.6);backdrop-filter:blur(20px);border-right:1px solid var(--border);display:flex;flex-direction:column;position:relative;z-index:20}
+  .logo{padding:22px 20px 18px;display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--border)}
+  .logo-icon{width:36px;height:36px;border-radius:10px;background:var(--grad);display:flex;align-items:center;justify-content:center;font-size:18px;box-shadow:0 4px 14px rgba(124,92,255,0.4)}
+  .logo-text b{font-size:15px;display:block}
+  .logo-text small{font-size:11px;color:var(--text-dim)}
+  .nav{flex:1;padding:14px 12px;overflow-y:auto}
+  .nav-item{display:flex;align-items:center;gap:12px;padding:11px 14px;border-radius:10px;color:var(--text-dim);font-size:14px;width:100%;text-align:left;margin-bottom:4px;transition:all .2s;position:relative}
+  .nav-item:hover{background:rgba(255,255,255,0.04);color:var(--text)}
+  .nav-item.active{background:rgba(124,92,255,0.15);color:#fff}
+  .nav-item.active::before{content:"";position:absolute;left:0;top:50%;transform:translateY(-50%);width:3px;height:18px;background:var(--grad);border-radius:0 3px 3px 0}
+  .nav-item .ico{font-size:18px;width:22px;text-align:center}
+  .nav-item .badge{margin-left:auto;background:var(--primary);color:#fff;font-size:10px;padding:1px 6px;border-radius:8px}
+  .nav-item .status-dot{width:7px;height:7px;border-radius:50%;margin-left:4px;flex-shrink:0;background:rgba(255,255,255,0.1);transition:all .3s}
+  .nav-item .status-dot.ready{background:var(--green);box-shadow:0 0 6px rgba(52,211,153,0.5)}
+  .nav-item .status-dot.active-step{background:var(--primary);box-shadow:0 0 6px rgba(124,92,255,0.5);animation:pulse 1.5s infinite}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.5}}
+  .sb-user{padding:14px;border-top:1px solid var(--border);display:flex;align-items:center;gap:10px}
+  .avatar{width:36px;height:36px;border-radius:50%;background:var(--grad-warm);display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600;flex-shrink:0}
+  .sb-user .info{flex:1;min-width:0}
+  .sb-user .info b{font-size:13px;display:block}
+  .main{display:flex;flex-direction:column;min-width:0;overflow:hidden}
+  .topbar{height:var(--tb-h);padding:0 22px;display:flex;align-items:center;gap:16px;background:rgba(15,12,41,0.5);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);flex-shrink:0}
+  .topbar .page-title{font-size:17px;font-weight:600}
+  .icon-btn{width:38px;height:38px;border-radius:10px;background:rgba(255,255,255,0.04);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:16px;margin-left:auto}
+  .content{flex:1;overflow-y:auto;padding:22px;-webkit-overflow-scrolling:touch}
+  .page{display:none;animation:fade .3s ease}
+  .page.active{display:block}
+  @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  .section-title{font-size:15px;font-weight:600;margin:0 0 14px;display:flex;align-items:center;gap:8px}
+  .section-title .more{margin-left:auto;font-size:12px;color:var(--text-dim);font-weight:400;cursor:pointer}
+  .card{background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);padding:18px;backdrop-filter:blur(10px)}
+  .btn{padding:9px 16px;border-radius:10px;font-size:13px;font-weight:500;background:rgba(255,255,255,0.06);border:1px solid var(--border);transition:all .2s;display:inline-flex;align-items:center;gap:6px}
+  .btn:hover{background:rgba(255,255,255,0.1)}
+  .btn-primary{background:var(--grad);border:none;color:#fff;box-shadow:0 4px 14px rgba(124,92,255,0.3)}
+  .btn-primary:hover{opacity:.92;transform:translateY(-1px)}
+  .btn-sm{padding:5px 10px;font-size:12px;border-radius:8px}
+  .btn-xs{padding:3px 7px;font-size:10px;border-radius:6px}
+  .btn-lg{padding:12px 24px;font-size:15px;border-radius:12px}
+  .tag{display:inline-flex;align-items:center;gap:3px;padding:2px 8px;border-radius:6px;font-size:11px;font-weight:500;background:rgba(124,92,255,0.15);color:var(--primary-2)}
+  .tag.cyan{background:rgba(34,211,238,0.15);color:var(--cyan)}
+  .tag.green{background:rgba(52,211,153,0.15);color:var(--green)}
+  .tag.orange{background:rgba(251,146,60,0.15);color:var(--orange)}
+  .tag.pink{background:rgba(244,114,182,0.15);color:var(--pink)}
+  .tag.red{background:rgba(248,113,113,0.15);color:var(--red)}
+  .tag.gray{background:rgba(255,255,255,0.06);color:var(--text-dim)}
+
+  .submit-bar{display:flex;align-items:center;gap:14px;padding:16px 20px;background:linear-gradient(135deg,rgba(124,92,255,0.1),rgba(34,211,238,0.05));border:1px solid rgba(124,92,255,0.25);border-radius:var(--radius);margin-top:18px}
+  .submit-bar .sb-info{flex:1;font-size:13px}
+  .submit-bar .sb-info b{color:var(--primary-2)}
+  .submit-bar .sb-topic{font-size:12px;color:var(--text-dim);margin-top:2px}
+  .step-indicator{display:flex;gap:6px;align-items:center;margin:0 10px}
+  .step-indicator .si{width:26px;height:26px;border-radius:50%;background:rgba(255,255,255,0.06);display:flex;align-items:center;justify-content:center;font-size:11px;color:var(--text-dim)}
+  .step-indicator .si.done{background:var(--grad);color:#fff}
+  .step-indicator .si.current{background:var(--primary);color:#fff;border:1.5px solid var(--primary-2);box-shadow:0 0 0 3px rgba(124,92,255,0.25)}
+  .step-indicator .si-line{width:16px;height:1px;background:var(--border)}
+
+  /* 话题标签 */
+  .topic-tags{display:flex;flex-wrap:wrap;gap:8px}
+  .topic-tag{
+    display:flex;align-items:center;gap:8px;padding:10px 14px;border-radius:10px;
+    background:rgba(255,255,255,0.03);border:1px solid var(--border);
+    font-size:13px;cursor:pointer;transition:all .2s;
+  }
+  .topic-tag:hover{border-color:var(--primary);background:rgba(124,92,255,0.06)}
+  .topic-tag .tt-heat{font-size:10px;color:var(--text-mute)}
+
+  /* AI输入 */
+  .ai-input-box{display:flex;gap:10px;flex-wrap:wrap}
+  .ai-input-box textarea{flex:1;min-width:200px;min-height:80px;background:rgba(255,255,255,0.05);border:1px solid var(--border);border-radius:10px;padding:12px 14px;outline:none;font-size:13px;color:var(--text);resize:vertical}
+  .ai-input-box textarea:focus{border-color:var(--primary)}
+
+  /* 脚本卡片 */
+  .script-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(380px,1fr));gap:14px}
+  .script-card{background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);padding:14px 16px 10px;transition:all .2s;cursor:pointer;position:relative}
+  .script-card:hover{border-color:var(--primary);transform:translateY(-2px);box-shadow:0 8px 32px rgba(0,0,0,0.3)}
+  .script-card.selected{border-color:var(--primary);background:rgba(124,92,255,0.06);box-shadow:0 0 0 2px rgba(124,92,255,0.2)}
+  .script-card .sc-header{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+  .script-card .sc-title{font-size:14px;font-weight:600;line-height:1.35;margin-bottom:10px}
+  .script-card .sc-body{overflow-y:auto;padding-right:4px;margin-bottom:8px;max-height:240px}
+  .script-card .sc-body::-webkit-scrollbar{width:4px}
+  .script-card .sc-section{margin-bottom:8px}
+  .script-card .sc-section .sc-label{font-size:10px;color:var(--cyan);font-weight:600;margin-bottom:3px}
+  .script-card .sc-section .sc-text{font-size:12px;color:var(--text-dim);line-height:1.55;white-space:pre-wrap}
+  .script-card .sc-check{width:22px;height:22px;border-radius:50%;border:2px solid var(--text-mute);display:flex;align-items:center;justify-content:center;font-size:11px;flex-shrink:0}
+  .script-card.selected .sc-check{background:var(--grad);border-color:transparent;color:#fff}
+  .script-card .sc-foot{display:flex;gap:6px;padding-top:8px;border-top:1px solid var(--border)}
+
+  /* 分镜表 */
+  .shot-table{width:100%;border-collapse:collapse;font-size:12px}
+  .shot-table th{text-align:left;font-weight:500;color:var(--text-dim);padding:10px 8px;background:rgba(255,255,255,0.02);border-bottom:1px solid var(--border);font-size:11px}
+  .shot-table td{padding:10px 8px;border-bottom:1px solid var(--border);vertical-align:top;line-height:1.5}
+  .shot-table tr:hover{background:rgba(255,255,255,0.02)}
+
+  /* 上传进度 */
+  .upload-progress{height:4px;background:rgba(255,255,255,0.06);border-radius:2px;overflow:hidden;margin-top:4px;width:100%}
+  .upload-progress .up-fill{height:100%;background:var(--grad);border-radius:2px;transition:width .3s;width:0%}
+  .upload-row{display:flex;align-items:center;gap:10px;padding:10px 12px;border-bottom:1px solid var(--border);flex-wrap:wrap}
+  .upload-row .ur-info{flex:1;min-width:120px}
+  .upload-row .ur-info .ur-name{font-size:12px;font-weight:500}
+  .upload-row .ur-info .ur-meta{font-size:10px;color:var(--text-dim)}
+  .upload-row .ur-status{font-size:11px;white-space:nowrap}
+  .upload-row .ur-actions{display:flex;gap:4px;flex-shrink:0}
+
+  /* 剪辑页 */
+  .edit-layout{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .footage-item{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--border)}
+  .footage-item .f-thumb{width:70px;height:45px;border-radius:6px;background:linear-gradient(135deg,#3a2d5c,#22d3ee);display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0}
+  .footage-item .f-info{flex:1;min-width:0}
+  .footage-item .f-info b{font-size:12px;display:block}
+  .footage-item .f-info span{font-size:10px;color:var(--text-dim)}
+  .progress-item{margin-bottom:14px}
+  .progress-item .pi-head{display:flex;justify-content:space-between;font-size:12px;margin-bottom:6px}
+  .progress-bar{height:6px;background:rgba(255,255,255,0.06);border-radius:3px;overflow:hidden}
+  .progress-bar .fill{height:100%;background:var(--grad);border-radius:3px;transition:width .5s}
+  .template-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px}
+  .template{background:var(--panel);border:1px solid var(--border);border-radius:12px;overflow:hidden;cursor:pointer;transition:all .2s}
+  .template:hover{border-color:var(--primary);transform:translateY(-2px)}
+  .template .thumb{aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;font-size:28px}
+  .template .info{padding:10px}
+  .template .info b{font-size:12px;display:block}
+  .template .info small{font-size:11px;color:var(--text-dim)}
+
+  /* 发布/复盘 */
+  .publish-layout{display:grid;grid-template-columns:1fr 1.5fr;gap:14px}
+  .platform-check{display:flex;flex-direction:column;gap:8px}
+  .pc-item{display:flex;align-items:center;gap:10px;padding:10px 12px;background:rgba(255,255,255,0.03);border:1px solid var(--border);border-radius:10px;cursor:pointer;transition:all .2s}
+  .pc-item:hover{background:rgba(255,255,255,0.06)}
+  .pc-item.checked{border-color:var(--primary);background:rgba(124,92,255,0.08)}
+  .pc-item .pico{font-size:20px}
+  .pc-item .pname{flex:1;font-size:13px}
+  .pc-item .pcheck{width:18px;height:18px;border-radius:5px;border:1.5px solid var(--text-mute);display:flex;align-items:center;justify-content:center;font-size:11px}
+  .pc-item.checked .pcheck{background:var(--grad);border-color:transparent;color:#fff}
+  .check-result{background:rgba(0,0,0,0.2);border-radius:10px;padding:12px;margin-top:14px}
+  .cr-item{display:flex;align-items:center;gap:8px;font-size:12px;padding:6px 0;border-bottom:1px solid var(--border)}
+  .pub-table{width:100%;border-collapse:collapse}
+  .pub-table th{text-align:left;font-size:12px;color:var(--text-dim);font-weight:500;padding:10px;border-bottom:1px solid var(--border)}
+  .pub-table td{padding:11px 10px;border-bottom:1px solid var(--border);font-size:13px}
+  .status{padding:2px 8px;border-radius:6px;font-size:11px;font-weight:500}
+  .status.done{background:rgba(52,211,153,0.15);color:var(--green)}
+  .status.pending{background:rgba(251,191,36,0.15);color:var(--yellow)}
+  .chart-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
+  .chart-box{background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);padding:16px}
+  .chart{height:260px}
+  .ai-advice{background:linear-gradient(135deg,rgba(124,92,255,0.1),rgba(34,211,238,0.1));border:1px solid rgba(124,92,255,0.2);border-radius:var(--radius);padding:16px;margin-top:14px}
+  .ai-advice h4{font-size:14px;margin-bottom:10px}
+  .ai-advice ul{list-style:none;padding:0}
+  .ai-advice li{font-size:13px;padding:6px 0 6px 18px;position:relative;color:var(--text-dim);line-height:1.6}
+  .ai-advice li::before{content:"✦";position:absolute;left:0;color:var(--cyan)}
+  .stat-row{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:18px}
+  .stat{background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);padding:16px}
+  .stat .label{font-size:12px;color:var(--text-dim)}
+  .stat .num{font-size:26px;font-weight:700;margin-top:6px;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .stat .delta{font-size:11px;margin-top:4px}
+  .stat .delta.up{color:var(--green)}
+
+  /* 拍摄页 */
+  .shoot-layout{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+
+  .mobile-tab{display:none}
+  /* iPad 横屏及以上 (1024px+) 用完整 sidebar */
+  /* iPad 竖屏 (768-1024px) 缩小 sidebar */
+  @media(max-width:1024px) and (min-width:769px){
+    :root{--sb-w:200px}
+    .script-cards{grid-template-columns:1fr}
+    .shoot-layout,.edit-layout,.publish-layout,.chart-grid{grid-template-columns:1fr 1fr}
+    .stat-row{grid-template-columns:repeat(2,1fr)}
+    .nav-item{font-size:13px;padding:9px 12px;gap:8px}
+    .logo{padding:16px 14px 14px}
+    .logo-icon{width:30px;height:30px;font-size:15px}
+    .logo-text b{font-size:13px}
+    .logo-text small{font-size:10px}
+    .content{padding:18px}
+    .topbar{padding:0 16px}
+    .topbar .page-title{font-size:15px}
+  }
+  @media(max-width:900px){
+    .shoot-layout,.edit-layout,.publish-layout,.chart-grid{grid-template-columns:1fr}
+    .stat-row{grid-template-columns:repeat(2,1fr)}
+    .script-cards{grid-template-columns:1fr}
+  }
+  @media(max-width:768px){
+    :root{--sb-w:0px}
+    .app{grid-template-columns:1fr}
+    .sidebar{display:none}
+    .mobile-tab{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:30;background:rgba(15,12,41,0.85);backdrop-filter:blur(20px);border-top:1px solid var(--border);padding:6px 4px calc(6px + env(safe-area-inset-bottom));justify-content:space-around}
+    .mt-item{display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 8px;border-radius:10px;color:var(--text-mute);font-size:10px;flex:1;transition:all .2s}
+    .mt-item .ico{font-size:18px}
+    .mt-item.active{color:var(--primary-2)}
+    .content{padding:16px 14px 80px}
+    .topbar{padding:0 14px}
+    .submit-bar{flex-direction:column;align-items:stretch;gap:10px}
+    .step-indicator{justify-content:center}
+  }
+  /* 弹窗移动端不溢出 */
+  @media(max-width:768px){
+    div[style*="max-width:600px"],div[style*="max-width:560px"],div[style*="max-width:520px"],div[style*="max-width:440px"]{padding:18px 14px !important;max-height:90vh !important}
+    #scriptChatModal>div{height:100dvh !important;max-height:100dvh !important}
+    #scriptChatMessages{padding-bottom:12px !important}
+    #manualDataBody .grid,#manualDataBody div[style*="grid-template-columns:repeat(2"]{grid-template-columns:1fr !important}
+  }
+  .toast{position:fixed;top:80px;left:50%;transform:translateX(-50%) translateY(-20px);background:rgba(15,12,41,0.95);border:1px solid var(--primary);color:#fff;padding:10px 20px;border-radius:10px;font-size:13px;z-index:100;opacity:0;transition:all .3s;pointer-events:none}
+  .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+  .loading-dots{display:inline-flex;gap:4px}
+  .loading-dots span{width:6px;height:6px;border-radius:50%;background:var(--primary);animation:ld 1.4s infinite}
+  .loading-dots span:nth-child(2){animation-delay:.2s}
+  .loading-dots span:nth-child(3){animation-delay:.4s}
+  .flow-item{transition:color .2s}
+  .flow-item.active{color:var(--primary-2);font-weight:600}
+  @keyframes ld{0%,80%,100%{opacity:0}40%{opacity:1}}
+</style>
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="logo"><div class="logo-icon">🚀</div><div class="logo-text"><b>Creator Hub</b><small>自媒体工作台</small></div></div>
+    <nav class="nav" id="nav">
+      <button class="nav-item active" data-page="inspire"><span class="ico">📝</span>灵感选题<div class="status-dot active-step" id="dot-inspire"></div></button>
+      <button class="nav-item" data-page="script"><span class="ico">✍️</span>脚本创作<div class="status-dot" id="dot-script"></div></button>
+      <button class="nav-item" data-page="shoot"><span class="ico">🎬</span>拍摄执行<div class="status-dot" id="dot-shoot"></div></button>
+      <button class="nav-item" data-page="edit"><span class="ico">✂️</span>剪辑后期<div class="status-dot" id="dot-edit"></div></button>
+      <button class="nav-item" data-page="publish"><span class="ico">🚀</span>发布分发<div class="status-dot" id="dot-publish"></div></button>
+      <button class="nav-item" data-page="review"><span class="ico">📊</span>数据复盘<div class="status-dot" id="dot-review"></div></button>
+    </nav>
+    <div class="sb-user"><div class="avatar">林</div><div class="info"><b>林晚晴</b><small>主理人 · Pro版</small></div></div>
+  </aside>
+  <div class="main">
+    <header class="topbar">
+      <div class="page-title" id="pageTitle">📝 灵感选题</div>
+      <button class="icon-btn" onclick="openApiKeyModal()">⚙️</button>
+    </header>
+    <div style="padding:6px 22px 0;font-size:11px;color:var(--text-mute);display:flex;gap:6px;flex-wrap:wrap;align-items:center;background:rgba(15,12,41,0.3);border-bottom:1px solid var(--border)">
+      <span>数据来源：</span>
+      <span id="flow-inspire" class="flow-item" style="cursor:pointer" onclick="switchPage('inspire')">选题</span><span>→</span>
+      <span id="flow-script" class="flow-item" style="cursor:pointer" onclick="switchPage('script')">脚本</span><span>→</span>
+      <span id="flow-shoot" class="flow-item" style="cursor:pointer" onclick="switchPage('shoot')">分镜</span><span>→</span>
+      <span id="flow-edit" class="flow-item" style="cursor:pointer" onclick="switchPage('edit')">素材</span><span>→</span>
+      <span id="flow-publish" class="flow-item" style="cursor:pointer" onclick="switchPage('publish')">成片</span><span>→</span>
+      <span id="flow-review" class="flow-item" style="cursor:pointer" onclick="switchPage('review')">发布</span>
+    </div>
+    <main class="content" id="content">
+
+      <!-- ============ 1. 灵感选题 ============ -->
+      <section class="page active" id="page-inspire">
+        <!-- AI自由输入选题 -->
+        <div class="card" style="margin-bottom:18px;background:linear-gradient(135deg,rgba(124,92,255,0.12),rgba(34,211,238,0.08))">
+          <div style="display:flex;align-items:center;gap:8px;margin-bottom:8px"><span style="font-size:20px">🤖</span><b style="font-size:15px">AI选题生成</b><span class="tag cyan">输入你的想法，AI帮你生成脚本</span></div>
+          <div style="font-size:12px;color:var(--text-dim);margin-bottom:12px">直接输入你想做的选题，AI会根据你的选题生成2-3版不同风格的脚本方案</div>
+          <div class="ai-input-box">
+            <textarea id="customTopic" placeholder="例如：打工人如何用AI工具提高工作效率、新手做小红书3个月涨粉1万的复盘、2026年最值得推荐的5款效率App……"></textarea>
+          </div>
+          <div style="display:flex;gap:8px;margin-top:12px">
+            <button class="btn-primary btn" onclick="generateScripts()">✨ AI生成脚本方案</button>
+            <span style="font-size:11px;color:var(--text-dim);margin:auto 0">支持任意选题，AI会生成不同风格的脚本</span>
+          </div>
+          <div id="scriptGenStatus" style="margin-top:10px;font-size:12px;color:var(--text-dim);display:none"></div>
+        </div>
+
+        <!-- AI热门选题 -->
+        <div class="section-title" style="display:flex;align-items:center;gap:8px">🔥 AI 生成热门选题 <span class="tag gray">近期爆款灵感</span><button class="btn btn-sm" style="margin-left:auto" onclick="generateHotTopics()">🔄 换一批选题</button></div>
+        <div class="card" style="background:linear-gradient(135deg,rgba(124,92,255,0.06),rgba(34,211,238,0.03))">
+          <div style="display:flex;gap:10px;margin-bottom:12px;flex-wrap:wrap">
+            <input id="searchKw" placeholder="输入关键词，如：AI工具、职场效率、副业、美食…" style="flex:1;min-width:200px;background:rgba(255,255,255,0.05);border:1px solid var(--border);border-radius:10px;padding:11px 14px;outline:none;font-size:13px;color:var(--text)">
+            <button class="btn-primary btn" onclick="generateHotTopics()">✨ 生成热门选题</button>
+            <button class="btn btn-sm" onclick="saveDraft()" title="保存草稿">💾 存草稿</button>
+          </div>
+          <div id="topicResults" style="display:none">
+            <div style="font-size:12px;color:var(--text-dim);margin-bottom:10px" id="topicResultTitle"></div>
+            <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px" id="topicTags"></div>
+          </div>
+        </div>
+
+        <!-- 提交栏 -->
+        <div class="submit-bar" style="margin-top:20px">
+          <div class="sb-info"><b>📌 输入选题后点击生成 → 选择满意的脚本方案</b><div class="sb-topic" id="inspireSelectedLabel">等待输入选题…</div></div>
+          <div class="step-indicator"><div class="si current">1</div><div class="si-line"></div><div class="si">2</div><div class="si-line"></div><div class="si">3</div><div class="si-line"></div><div class="si">4</div><div class="si-line"></div><div class="si">5</div><div class="si-line"></div><div class="si">6</div></div>
+        </div>
+      </section>
+
+      <!-- ============ 2. 脚本创作 ============ -->
+      <section class="page" id="page-script">
+        <div class="submit-bar" style="margin-bottom:18px">
+          <div class="sb-info"><b>📌 当前选题</b><div class="sb-topic" id="scriptTopicLabel">等待选题页生成…</div></div>
+          <div class="step-indicator"><div class="si done">1</div><div class="si-line"></div><div class="si current">2</div><div class="si-line"></div><div class="si">3</div><div class="si-line"></div><div class="si">4</div><div class="si-line"></div><div class="si">5</div><div class="si-line"></div><div class="si">6</div></div>
+        </div>
+        <div id="scriptCardsArea">
+          <div style="color:var(--text-mute);text-align:center;padding:60px 20px">
+            <div style="font-size:40px;margin-bottom:16px">📝</div>
+            <div>请在"灵感选题"页面输入选题并点击"AI生成脚本方案"</div>
+          </div>
+        </div>
+        <div class="submit-bar" style="margin-top:18px;display:none" id="scriptSubmitBar">
+          <div class="sb-info"><b>✅ 选定脚本 → 提交到拍摄执行</b></div>
+          <button class="btn-primary btn-lg" onclick="submitToShoot()">🎬 提交到拍摄执行 →</button>
+        </div>
+      </section>
+
+/div>
+
+      <!-- ============ 3. 拍摄执行 ============ -->
+      <section class="page" id="page-shoot">
+        <div class="submit-bar" style="margin-bottom:18px">
+          <div class="sb-info"><b>📌 当前选题</b><div class="sb-topic" id="shootTopicLabel">等待脚本页提交…</div></div>
+          <div class="step-indicator"><div class="si done">1</div><div class="si-line"></div><div class="si done">2</div><div class="si-line"></div><div class="si current">3</div><div class="si-line"></div><div class="si">4</div><div class="si-line"></div><div class="si">5</div><div class="si-line"></div><div class="si">6</div></div>
+        </div>
+        <div class="section-title" style="display:flex;align-items:center;gap:8px">🎬 拍摄分镜表 <span class="tag cyan">根据脚本自动生成</span><button class="btn btn-sm" style="margin-left:auto" onclick="exportShotsCSV()">📊 导出Excel</button></div>
+        <div class="card" style="padding:0;overflow:auto" id="shotTableArea">
+          <div style="color:var(--text-mute);text-align:center;padding:40px">等待脚本提交后自动生成分镜…</div>
+        </div>
+        <div style="margin-top:12px;color:var(--text-dim);font-size:12px" id="shotSummary"></div>
+
+        <div class="submit-bar" style="margin-top:18px">
+          <div class="sb-info"><b>✅ 拍摄完成 → 提交到AI剪辑</b></div>
+          <button class="btn-primary btn-lg" onclick="submitToEdit()">✂️ 提交素材到剪辑 →</button>
+        </div>
+      </section>
+
+      <!-- ============ 4. 剪辑后期（改为剪映剪辑教程） ============ -->
+      <section class="page" id="page-edit">
+        <div class="submit-bar" style="margin-bottom:18px">
+          <div class="sb-info"><b>📌 当前选题</b><div class="sb-topic" id="editTopicLabel">等待拍摄页提交…</div></div>
+          <div class="step-indicator"><div class="si done">1</div><div class="si-line"></div><div class="si done">2</div><div class="si-line"></div><div class="si done">3</div><div class="si-line"></div><div class="si current">4</div><div class="si-line"></div><div class="si">5</div><div class="si-line"></div><div class="si">6</div></div>
+        </div>
+
+        <div class="section-title" style="margin-top:20px;display:flex;align-items:center;gap:8px">🎬 剪映剪辑教程 <button class="btn btn-sm" style="margin-left:auto" onclick="generateJianyingTutorial()">🤖 生成剪映剪辑教程</button></div>
+        <div class="card" id="editTutorialArea">
+          <div style="color:var(--text-mute);font-size:12px;padding:30px;text-align:center">点击右上角「🤖 生成剪映剪辑教程」，AI 会根据分镜与脚本，输出在剪映里从导入、配乐、音效、动画、字幕、转场到导出成片的完整操作步骤，可直接照着一步步剪辑。</div>
+        </div>
+
+        <div class="submit-bar" style="margin-top:18px">
+          <div class="sb-info"><b>✅ 成片确认 → 发布</b></div>
+          <button class="btn-primary btn-lg" onclick="submitToPublish()">🚀 提交到发布 →</button>
+        </div>
+      </section>
+
+      <section class="page" id="page-publish">
+        <div class="submit-bar" style="margin-bottom:18px">
+          <div class="sb-info"><b>📌 当前选题</b><div class="sb-topic" id="pubTopicLabel">等待剪辑页提交…</div></div>
+          <div class="step-indicator"><div class="si done">1</div><div class="si-line"></div><div class="si done">2</div><div class="si-line"></div><div class="si done">3</div><div class="si-line"></div><div class="si done">4</div><div class="si-line"></div><div class="si current">5</div><div class="si-line"></div><div class="si">6</div></div>
+        </div>
+        <div class="publish-layout">
+          <div>
+            <div class="section-title">🎯 选择发布平台</div>
+            <div class="card">
+              <div class="platform-check" id="platformCheck"></div>
+              <button class="btn-primary btn" style="width:100%;margin-top:14px;justify-content:center" onclick="publishAll()">🚀 一键生成文案</button>
+            </div>
+          </div>
+          <div>
+            <div class="section-title" style="display:flex;align-items:center;gap:8px">📝 发布文案 <span class="tag gray">AI 生成·自动合规</span></div>
+            <div id="copyCardArea" style="display:none"></div>
+            <div class="section-title" style="margin-top:18px">📋 发布记录</div>
+            <div class="card" style="padding:0;overflow:hidden"><table class="pub-table"><thead><tr><th>标题</th><th>平台</th><th>时间</th><th>状态</th></tr></thead><tbody id="pubBody"></tbody></table></div>
+          </div>
+        </div>
+        <div class="submit-bar" style="margin-top:18px"><div class="sb-info"><b>✅ 发布后查看数据</b></div><button class="btn-primary btn-lg" onclick="goToReview()">📊 前往复盘 →</button></div>
+      </section>
+
+      <section class="page" id="page-review">
+        <div class="submit-bar" style="margin-bottom:18px">
+          <div class="sb-info"><b>📌 完整链路：选题→脚本→拍摄→剪辑→发布→复盘</b> ✅</div>
+          <div class="step-indicator"><div class="si done">1</div><div class="si-line"></div><div class="si done">2</div><div class="si-line"></div><div class="si done">3</div><div class="si-line"></div><div class="si done">4</div><div class="si-line"></div><div class="si done">5</div><div class="si-line"></div><div class="si current">6</div></div>
+        </div>
+
+        <div class="section-title" style="display:flex;align-items:center;gap:8px">📊 分平台数据 <span class="tag gray">切换查看</span><button class="btn btn-sm" style="margin-left:auto" onclick="openManualData()">📝 手动录入数据</button></div>
+        <div style="display:flex;gap:6px;margin-bottom:14px;flex-wrap:wrap" id="reviewTabs"></div>
+        <div class="stat-row" id="reviewStats"></div>
+
+        <div class="chart-grid">
+          <div class="chart-box"><div class="section-title">📊 近7天数据趋势</div><div class="chart" id="chartTrend"></div></div>
+          <div class="chart-box"><div class="section-title">🥧 平台流量占比</div><div class="chart" id="chartPie"></div></div>
+        </div>
+
+        <div class="ai-advice" id="aiAdviceCard">
+          <h4>🤖 AI 优缺点分析 & 下次调整方向</h4>
+          <div id="aiAdviceBody"><ul><li>点击"生成AI分析"基于本次数据获取建议</li></ul></div>
+          <button class="btn btn-sm" style="margin-top:10px" onclick="genAIAnalysis()">🤖 生成AI分析</button>
+        </div>
+
+        <button class="btn-primary btn" style="margin-top:14px" onclick="exportCSV()">📊 导出Excel</button>
+      </section>
+
+      <!-- 手动录入数据弹窗 -->
+      <div style="display:none;position:fixed;inset:0;z-index:200;background:rgba(0,0,0,0.75);backdrop-filter:blur(6px);align-items:center;justify-content:center;padding:20px" id="manualDataModal">
+        <div style="background:var(--panel-solid);border:1px solid var(--border);border-radius:var(--radius);max-width:560px;width:100%;max-height:85vh;overflow-y:auto;box-shadow:0 20px 60px rgba(0,0,0,0.5)">
+          <div style="padding:16px 20px;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:10px"><span style="font-size:18px">📝</span><b>手动录入各平台数据</b><button onclick="closeManualData()" style="font-size:20px;opacity:.5;cursor:pointer;margin-left:auto">✕</button></div>
+          <div id="manualDataBody" style="padding:20px"></div>
+          <div style="padding:0 20px 20px;display:flex;gap:10px"><button class="btn" style="flex:1;justify-content:center" onclick="closeManualData()">取消</button><button class="btn-primary btn" style="flex:1;justify-content:center" onclick="saveManualData()">💾 保存并展示</button></div>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+<nav class="mobile-tab" id="mobileTab">
+  <button class="mt-item active" data-page="inspire"><span class="ico">📝</span>选题</button>
+  <button class="mt-item" data-page="script"><span class="ico">✍️</span>脚本</button>
+  <button class="mt-item" data-page="shoot"><span class="ico">🎬</span>拍摄</button>
+  <button class="mt-item" data-page="edit"><span class="ico">✂️</span>剪辑</button>
+  <button class="mt-item" data-page="publish"><span class="ico">🚀</span>发布</button>
+  <button class="mt-item" data-page="review"><span class="ico">📊</span>复盘</button>
+</nav>
+<div class="toast" id="toast"></div>
+
+<!-- API Key 弹窗 -->
+<div style="display:none;position:fixed;inset:0;z-index:200;background:rgba(0,0,0,0.75);backdrop-filter:blur(6px);align-items:center;justify-content:center;padding:20px" id="apiKeyModal">
+  <div style="background:var(--panel-solid);border:1px solid var(--border);border-radius:var(--radius);max-width:440px;width:100%;padding:28px 24px;box-shadow:0 20px 60px rgba(0,0,0,0.5)">
+    <div style="text-align:center;margin-bottom:20px">
+      <div style="font-size:36px;margin-bottom:10px">🔑</div>
+      <b style="font-size:17px">设置 DeepSeek API Key</b>
+      <div style="font-size:12px;color:var(--text-dim);margin-top:8px">API Key 存储在本地浏览器，不会上传到任何服务器</div>
+    </div>
+    <input id="apiKeyInput" placeholder="sk-..." style="width:100%;background:rgba(255,255,255,0.05);border:1px solid var(--border);border-radius:10px;padding:12px 14px;outline:none;font-size:14px;color:var(--text);margin-bottom:16px;box-sizing:border-box">
+    <div style="display:flex;gap:10px">
+      <button class="btn" style="flex:1;justify-content:center" onclick="closeApiKeyModal()">取消</button>
+      <button class="btn-primary btn" style="flex:1;justify-content:center" onclick="saveApiKey()">💾 保存</button>
+    </div>
+    <div style="font-size:11px;color:var(--text-mute);margin-top:14px;text-align:center">
+      获取 API Key：<a href="https://platform.deepseek.com/api_keys" target="_blank" style="color:var(--cyan)">platform.deepseek.com</a>
+    </div>
+  </div>
+</div>
+
+<script>
+const WF={topic:null,scripts:[],selectedScript:null,shots:[],footages:[],currentStep:1};
+const PAGE_TITLES={inspire:'📝 灵感选题',script:'✍️ 脚本创作',shoot:'🎬 拍摄执行',edit:'✂️ 剪辑后期',publish:'🚀 发布分发',review:'📊 数据复盘'};
+
+/* ============ DeepSeek API 调用 ============ */
+async function callDeepSeek(systemPrompt,userPrompt){
+  const apiKey=localStorage.getItem('deepseek_apikey');
+  if(!apiKey){
+    toast('请先设置 DeepSeek API Key（点击右上角 ⚙️）');
+    openApiKeyModal();
+    throw new Error('No API key');
+  }
+  const resp=await fetch('https://api.deepseek.com/chat/completions',{
+    method:'POST',
+    headers:{'Content-Type':'application/json','Authorization':`Bearer ${apiKey}`},
+    body:JSON.stringify({
+      model:'deepseek-chat',
+      messages:[{role:'system',content:systemPrompt},{role:'user',content:userPrompt}],
+      temperature:0.8,
+      response_format:{type:'json_object'}
+    })
+  });
+  if(!resp.ok){
+    const errText=await resp.text();
+    throw new Error(`API错误 ${resp.status}: ${errText}`);
+  }
+  const data=await resp.json();
+  const content=data.choices[0].message.content;
+  try{
+    return JSON.parse(content);
+  }catch(e){
+    // 容错：尝试提取 JSON 片段
+    const m=content.match(/\{[\s\S]*\}/);
+    if(m)return JSON.parse(m[0]);
+    throw new Error('返回格式解析失败');
+  }
+}
+
+/* ============ API Key 弹窗 ============ */
+function openApiKeyModal(){
+  const existing=localStorage.getItem('deepseek_apikey')||'';
+  document.getElementById('apiKeyInput').value=existing;
+  document.getElementById('apiKeyModal').style.display='flex';
+}
+function closeApiKeyModal(){
+  document.getElementById('apiKeyModal').style.display='none';
+}
+function saveApiKey(){
+  const key=document.getElementById('apiKeyInput').value.trim();
+  if(!key){toast('请输入 API Key');return}
+  localStorage.setItem('deepseek_apikey',key);
+  closeApiKeyModal();
+  toast('API Key 已保存！');
+}
+
+/* ============ localStorage 持久化 ============ */
+function saveWF(){
+  // objectURL 不能持久化，保存时排除
+  const toSave={...WF,footages:WF.footages.map(f=>{
+    const {objectURL,...rest}=f;
+    return rest;
+  })};
+  try{localStorage.setItem('creator_hub_data',JSON.stringify(toSave));}catch(e){}
+}
+function loadWF(){
+  const saved=localStorage.getItem('creator_hub_data');
+  if(saved){
+    try{
+      const parsed=JSON.parse(saved);
+      Object.assign(WF,parsed);
+      // footages 的 objectURL 已失效，标记需重新选择
+      if(WF.footages&&WF.footages.length){
+        WF.footages.forEach(f=>{f.objectURL=null;f.needsReupload=true;});
+      }
+    }catch(e){}
+  }
+}
+
+/* ============ AI 生成热门选题 ============ */
+async function generateHotTopics(){
+  const kw=document.getElementById('searchKw').value.trim();
+  if(!kw){toast('请输入关键词');return}
+  document.getElementById('topicResults').style.display='block';
+  document.getElementById('topicResultTitle').innerHTML='<span class="loading-dots"><span></span><span></span><span></span></span> AI正在生成近期热门选题…';
+  document.getElementById('topicTags').innerHTML='';
+  try{
+    const sys=`你是一个自媒体爆款选题策划专家。用户会输入一个领域关键词，你需要基于近期平台热点，生成10个与该关键词相关、近期正在或容易爆的热门选题。返回严格JSON格式：{"total":10,"topics":[{"title":"选题标题(20字内,吸引人)","reason":"为什么热门(20字内)","platform":"抖音"或"小红书"或"B站"}]}。必须返回10个，覆盖不同平台和角度，避免重复。只返回JSON，不要其他文字。`;
+    const data=await callDeepSeek(sys,`领域关键词：${kw}`);
+    const topics=data.topics||[];
+    if(!topics.length){document.getElementById('topicResultTitle').textContent='未生成选题，请重试';return;}
+    document.getElementById('topicResultTitle').textContent=`🔥 AI 为"${kw}"生成了 ${topics.length} 个近期热门选题：`;
+    document.getElementById('topicTags').innerHTML=topics.map(t=>`
+      <div class="card" style="padding:12px 14px;cursor:default">
+        <div style="font-size:13px;font-weight:600;line-height:1.4;margin-bottom:6px">${t.title}</div>
+        <div style="font-size:11px;color:var(--text-dim);margin-bottom:8px">🔥 ${t.reason||''}</div>
+        <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">
+          <span class="tag ${t.platform==='抖音'?'cyan':t.platform==='小红书'?'pink':'green'}">${t.platform||'通用'}</span>
+          <button class="btn btn-xs" style="margin-left:auto;color:var(--cyan)" onclick="regenTopic('${t.title.replace(/'/g,"\\'")}')">🔄 换一批</button>
+          <button class="btn btn-xs" style="background:var(--grad);border:none;color:#fff" onclick="useTopic('${t.title.replace(/'/g,"\\'")}')">✅ 选用</button>
+        </div>
+      </div>`).join('');
+    toast(`已生成 ${topics.length} 个热门选题！`);
+  }catch(e){toast('生成失败：'+e.message);document.getElementById('topicResultTitle').textContent='生成失败，请重试';}
+}
+function useTopic(title){
+  const el=document.getElementById('customTopic');
+  if(el)el.value=title;
+  toast('已填入，可在上方生成脚本');
+}
+async function regenTopic(oldTitle){
+  const kw=document.getElementById('searchKw').value.trim();
+  if(!kw){toast('请输入关键词');return}
+  document.getElementById('topicResultTitle').innerHTML='<span class="loading-dots"><span></span><span></span><span></span></span> AI正在重新生成…';
+  try{
+    const sys=`你是一个自媒体爆款选题策划专家。用户会输入一个领域关键词和1个不想要的标题，你需要生成10个与该关键词相关、近期热门、且不同于给定标题的选题。返回严格JSON格式：{"total":10,"topics":[{"title":"选题标题(20字内)","reason":"为什么热门(20字内)","platform":"抖音"或"小红书"或"B站"}]}。必须返回10个，覆盖不同平台角度。只返回JSON，不要其他文字。`;
+    const data=await callDeepSeek(sys,`领域关键词：${kw}\n不要重复这个标题：${oldTitle}`);
+    const topics=data.topics||[];
+    if(!topics.length){document.getElementById('topicResultTitle').textContent='未生成选题，请重试';return;}
+    document.getElementById('topicResultTitle').textContent=`🔥 已重新生成 ${topics.length} 个热门选题：`;
+    document.getElementById('topicTags').innerHTML=topics.map(t=>`
+      <div class="card" style="padding:12px 14px;cursor:default">
+        <div style="font-size:13px;font-weight:600;line-height:1.4;margin-bottom:6px">${t.title}</div>
+        <div style="font-size:11px;color:var(--text-dim);margin-bottom:8px">🔥 ${t.reason||''}</div>
+        <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">
+          <span class="tag ${t.platform==='抖音'?'cyan':t.platform==='小红书'?'pink':'green'}">${t.platform||'通用'}</span>
+          <button class="btn btn-xs" style="margin-left:auto;color:var(--cyan)" onclick="regenTopic('${t.title.replace(/'/g,"\\'")}')">🔄 换一批</button>
+          <button class="btn btn-xs" style="background:var(--grad);border:none;color:#fff" onclick="useTopic('${t.title.replace(/'/g,"\\'")}')">✅ 选用</button>
+        </div>
+      </div>`).join('');
+    toast('已换一批选题！');
+  }catch(e){toast('生成失败：'+e.message);document.getElementById('topicResultTitle').textContent='生成失败，请重试';}
+}
+function saveDraft(){
+  WF.draftSaved=true;saveWF();
+  toast('💾 草稿已保存');
+}
+
+/* ============ AI生成脚本 ============ */
+async function generateScripts(){
+  const topic=document.getElementById('customTopic').value.trim();
+  if(!topic){toast('请输入选题内容');return}
+  WF.topic=topic;saveWF();
+  document.getElementById('scriptGenStatus').style.display='block';
+  document.getElementById('scriptGenStatus').innerHTML='<span class="loading-dots"><span></span><span></span><span></span></span> AI正在根据你的选题生成不同风格的脚本方案…';
+  document.getElementById('inspireSelectedLabel').textContent=`选题：${topic}`;
+  try{
+    const sys=`你是一个专业的短视频脚本编剧。用户会给出一个选题，你需要生成3版不同风格的脚本。脚本必须为原创内容，不得抄袭现有作品，避免直接复制网络文案，用独特角度和表达方式。返回严格JSON格式：{"total":3,"scripts":[{"version":"V1 实操教程型","style":"教程","title":"吸引人的标题","hook":"黄金3秒开头(1-2句话)","body":"正文内容(200-400字)","cta":"结尾引导语(1-2句话)"},{"version":"V2 故事经验型","style":"故事","title":"...","hook":"...","body":"...","cta":"..."},{"version":"V3 避坑指南型","style":"避坑","title":"...","hook":"...","body":"...","cta":"..."}]}。三版风格必须分别是教程型、故事型、避坑型。只返回JSON，不要其他文字。`;
+    const data=await callDeepSeek(sys,`选题：${topic}`);
+    WF.scripts=data.scripts;saveWF();
+    document.getElementById('scriptGenStatus').innerHTML=`✅ 已生成 ${data.total} 版脚本方案，<a href="javascript:switchPage('script')" style="color:var(--cyan)">点击查看</a>`;
+    toast(`已生成${data.total}版脚本！`);
+    switchPage('script');
+  }catch(e){document.getElementById('scriptGenStatus').textContent='❌ 生成失败：'+e.message;}
+}
+
+/* ============ 脚本展示 ============ */
+function renderScriptCards(){
+  if(!WF.scripts.length){
+    document.getElementById('scriptCardsArea').innerHTML='<div style="color:var(--text-mute);text-align:center;padding:60px 20px"><div style="font-size:40px;margin-bottom:16px">📝</div><div>请在"灵感选题"页面输入选题并点击"AI生成脚本方案"</div></div>';
+    document.getElementById('scriptSubmitBar').style.display='none';
+    return;
+  }
+  document.getElementById('scriptTopicLabel').textContent=WF.topic;
+  document.getElementById('scriptCardsArea').innerHTML=`
+    <div style="margin-bottom:14px;font-size:13px;color:var(--text-dim)">AI为选题"<b style="color:var(--text)">${WF.topic}</b>"生成了 <b>${WF.scripts.length}</b> 版脚本，点击选择最满意的一版：</div>
+    <div class="script-cards">${WF.scripts.map((s,i)=>`
+      <div class="script-card ${WF.selectedScript===i?'selected':''}" onclick="selectScript(${i})">
+        <div class="sc-header">
+          <div class="sc-check">${WF.selectedScript===i?'✓':''}</div>
+          <span class="tag ${s.style==='教程'?'cyan':s.style==='故事'?'pink':'orange'}">${s.version}</span>
+        </div>
+        <div class="sc-title">${s.title}</div>
+        <div class="sc-body">
+          <div class="sc-section"><div class="sc-label">⚡ 黄金3秒</div><div class="sc-text">${s.hook}</div></div>
+          <div class="sc-section"><div class="sc-label">📝 正文</div><div class="sc-text">${s.body}</div></div>
+          <div class="sc-section"><div class="sc-label">🎬 结尾引导</div><div class="sc-text">${s.cta}</div></div>
+        </div>
+        <div style="display:flex;gap:6px;margin-top:0;padding-top:8px;border-top:1px solid var(--border);flex-shrink:0" onclick="event.stopPropagation()" class="sc-foot">
+          <button class="btn btn-xs" onclick="regenerateOne(${i},'${s.style}')" style="color:var(--cyan)">🔄 重新生成此版</button>
+          ${WF.selectedScript===i?`<button class="btn btn-xs" style="background:var(--grad);border:none;color:#fff;margin-left:auto" onclick="openScriptChat()">💬 AI 对话调整</button>`:''}
+        </div>
+      </div>`).join('')}</div>`;
+  document.getElementById('scriptSubmitBar').style.display='flex';
+}
+function selectScript(i){
+  WF.selectedScript=i;saveWF();renderScriptCards();
+  if(i>=0)toast(`已选定${WF.scripts[i].version}，可点击对话调整或提交`);
+}
+
+/* 单独重新生成某个版本 */
+async function regenerateOne(i,style){
+  toast('正在重新生成…');
+  try{
+    const styleMap={'教程':'实操教程型','故事':'故事经验型','避坑':'避坑指南型'};
+    const styleName=styleMap[style]||style;
+    const sys=`你是一个专业的短视频脚本编剧。用户会给出一个选题和要求的风格，你生成一版脚本。脚本必须为原创内容，不得抄袭现有作品，避免直接复制网络文案，用独特角度和表达方式。返回严格JSON格式：{"version":"V${i+1} ${styleName}","style":"${style}","title":"吸引人的标题","hook":"黄金3秒开头","body":"正文内容(200-400字)","cta":"结尾引导语"}。只返回JSON，不要其他文字。`;
+    const data=await callDeepSeek(sys,`选题：${WF.topic}\n风格要求：${styleName}`);
+    WF.scripts[i]=data;saveWF();
+    renderScriptCards();
+    toast('已重新生成！');
+  }catch(e){toast('生成失败：'+e.message);}
+}
+
+/* ============ 脚本AI对话调整 ============ */
+let scriptChatHistory=[], scriptChatLatest=null;
+function openScriptChat(){
+  if(WF.selectedScript===null){toast('请先选定一版脚本');return}
+  const s=WF.scripts[WF.selectedScript];
+  scriptChatLatest={title:s.title,hook:s.hook,body:s.body,cta:s.cta};
+  scriptChatHistory=[];
+  document.getElementById('scriptChatWelcome').innerHTML=`
+    🤖 你好！我已读取你选定的脚本。<b>「${s.title.substring(0,30)}…」</b><br><br>
+    你可以告诉我想要怎么调整，比如：<br>
+    • "把语气改得更活泼一点"<br>
+    • "正文太长了，精简到200字"<br>
+    • "增加一个具体的案例"<br>
+    • "标题不够吸引人，帮我想5个更好的"<br>
+    • "把结尾改得更自然，不要太像广告"`;
+  // 清除历史消息（保留欢迎语）
+  const msgs=document.getElementById('scriptChatMessages');
+  msgs.querySelectorAll('.chat-msg').forEach(e=>e.remove());
+  document.getElementById('scriptChatInput').value='';
+  document.getElementById('scriptChatModal').style.display='flex';
+}
+function closeScriptChat(){
+  document.getElementById('scriptChatModal').style.display='none';
+  scriptChatHistory=[];
+}
+async function sendScriptChat(){
+  const input=document.getElementById('scriptChatInput');
+  const msg=input.value.trim();
+  if(!msg)return;
+  const msgs=document.getElementById('scriptChatMessages');
+  // 添加用户消息
+  const userEl=document.createElement('div');userEl.className='chat-msg';
+  userEl.style.cssText='background:rgba(255,255,255,0.04);border-radius:10px;padding:10px;margin-bottom:8px;font-size:12px;text-align:right';
+  userEl.textContent=msg;msgs.appendChild(userEl);
+  // 添加加载指示
+  const loadEl=document.createElement('div');loadEl.className='chat-msg';loadEl.id='scLoading';
+  loadEl.innerHTML='<span class="loading-dots"><span></span><span></span><span></span></span> AI思考中…';
+  loadEl.style.cssText='font-size:12px;color:var(--text-dim);margin-bottom:8px';msgs.appendChild(loadEl);
+  msgs.scrollTop=msgs.scrollHeight;
+  input.value='';
+  scriptChatHistory.push({role:'user',content:msg});
+  try{
+    const s=scriptChatLatest;
+    const sys=`你是一个专业的短视频脚本编剧助手。用户选定了以下脚本，会提出修改意见，你需要根据意见调整脚本。返回严格JSON格式：{"reply":"简短回复说明你做了什么修改","title":"新标题","hook":"新黄金3秒","body":"新正文","cta":"新结尾引导"}。只返回JSON，不要其他文字。`;
+    const userPrompt=`选题：${WF.topic}\n当前脚本：\n标题：${s.title}\n黄金3秒：${s.hook}\n正文：${s.body}\n结尾引导：${s.cta}\n\n对话历史：\n${scriptChatHistory.map(h=>(h.role==='user'?'用户：':'AI：')+h.content).join('\n')}\n\n用户最新意见：${msg}`;
+    const data=await callDeepSeek(sys,userPrompt);
+    const loadEl=document.getElementById('scLoading');if(loadEl)loadEl.remove();
+    // AI回复：展示调整说明 + 完整新脚本
+    const aiEl=document.createElement('div');aiEl.className='chat-msg';
+    aiEl.style.cssText='background:rgba(124,92,255,0.08);border-radius:10px;padding:12px;margin-bottom:8px;font-size:12px;color:var(--text-dim);line-height:1.6;max-height:none;overflow:visible';
+    aiEl.innerHTML=`🤖 ${data.reply||'已根据你的意见调整脚本'}<br><br><b>新标题：</b>${data.title||s.title}<br><b>新钩子：</b>${data.hook||s.hook}<br><b>新正文：</b><br>${(data.body||s.body).replace(/\n/g,'<br>')}<br><b>新结尾引导：</b>${data.cta||s.cta}`;
+    msgs.appendChild(aiEl);
+    msgs.scrollTop=msgs.scrollHeight;
+    scriptChatLatest={title:data.title||s.title,hook:data.hook||s.hook,body:data.body||s.body,cta:data.cta||s.cta};
+    scriptChatHistory.push({role:'assistant',content:data.reply||'已调整'});
+  }catch(e){
+    const loadEl=document.getElementById('scLoading');if(loadEl)loadEl.remove();
+    const errEl=document.createElement('div');errEl.className='chat-msg';
+    errEl.style.cssText='color:var(--red);font-size:12px;margin-bottom:8px';
+    errEl.textContent='❌ 请求失败：'+e.message;msgs.appendChild(errEl);
+  }
+}
+function applyScriptChatChanges(){
+  if(!scriptChatLatest||WF.selectedScript===null)return;
+  WF.scripts[WF.selectedScript]={
+    ...WF.scripts[WF.selectedScript],
+    title:scriptChatLatest.title,
+    hook:scriptChatLatest.hook,
+    body:scriptChatLatest.body,
+    cta:scriptChatLatest.cta,
+    version:WF.scripts[WF.selectedScript].version.replace('(已调整)','')+'(已调整)'
+  };
+  saveWF();
+  renderScriptCards();
+  closeScriptChat();
+  toast('已应用修改！');
+}
+
+/* ============ 脚本→拍摄 ============ */
+async function submitToShoot(){
+  if(WF.selectedScript===null){toast('请先选择一版脚本');return}
+  const s=WF.scripts[WF.selectedScript];
+  WF.currentStep=3;saveWF();updateAllStatus();updateTopicLabels();
+  document.getElementById('shotTableArea').innerHTML='<div style="color:var(--text-dim);text-align:center;padding:40px"><span class="loading-dots"><span></span><span></span><span></span></span> 正在根据脚本生成拍摄分镜…</div>';
+  switchPage('shoot');
+  try{
+    const sys=`你是一个专业的短视频拍摄导演。用户会给出选题和脚本，你需要生成拍摄分镜表。返回严格JSON格式：{"total_shots":数字,"estimated_duration":"如 2分30秒","shots":[{"num":1,"name":"镜头名称","content":"拍摄内容描述","duration":"如 5秒","camera":"机位如 近景/中景/特写","props":"需要的道具","scene":"场景如 室内/户外","notes":"拍摄备注"}],"props_checklist":["道具1","道具2"]}。生成4-8个镜头。只返回JSON，不要其他文字。`;
+    const userPrompt=`选题：${WF.topic}\n脚本标题：${s.title}\n脚本正文：${s.body}`;
+    const data=await callDeepSeek(sys,userPrompt);
+    WF.shots=data.shots;saveWF();
+    renderShotTable(data);
+    toast('分镜已生成！共'+data.total_shots+'个镜头');
+  }catch(e){toast('分镜生成失败：'+e.message);document.getElementById('shotTableArea').innerHTML='<div style="color:var(--red);text-align:center;padding:40px">❌ 分镜生成失败：'+e.message+'</div>';}
+}
+function renderShotTable(data){
+  document.getElementById('shotTableArea').innerHTML=`
+    <table class="shot-table">
+      <thead><tr><th>#</th><th>镜头名称</th><th>拍摄内容</th><th>时长</th><th>机位</th><th>道具</th><th>场景</th><th>备注</th></tr></thead>
+      <tbody>${data.shots.map(s=>`<tr>
+        <td style="font-weight:700;color:var(--primary-2)">${s.num}</td>
+        <td style="font-weight:500;white-space:nowrap">${s.name}</td>
+        <td style="max-width:260px">${s.content}</td>
+        <td style="white-space:nowrap"><span class="tag cyan">${s.duration}</span></td>
+        <td style="font-size:11px">${s.camera}</td>
+        <td style="font-size:11px">${s.props}</td>
+        <td style="font-size:11px">${s.scene}</td>
+        <td style="font-size:10px;color:var(--text-dim);max-width:160px">${s.notes}</td>
+      </tr>`).join('')}</tbody></table>`;
+  document.getElementById('shotSummary').innerHTML=`
+    📊 共 <b>${data.total_shots}</b> 个镜头 · 预计总时长 <b>${data.estimated_duration}</b>
+    ${data.props_checklist&&data.props_checklist.length?`<br>🎒 需要准备：${data.props_checklist.join(' / ')}`:''}`;
+}
+
+function exportShotsCSV(){
+  if(!WF.shots.length){toast('暂无可导出的分镜');return}
+  const topic=(WF.topic||'未命名选题').replace(/[,\n]/g,' ');
+  const ts=new Date().toISOString().slice(0,19).replace(/[:T]/g,'-');
+  const fileName=`分镜表_${topic}_${ts}.csv`;
+  const header='镜头号,镜头名称,拍摄内容,时长,机位,道具,场景,备注';
+  const rows=WF.shots.map(s=>[s.num,s.name,s.content,s.duration,s.camera,s.props,s.scene,s.notes].map(v=>`"${(v||'').toString().replace(/"/g,'""')}"`).join(','));
+  const csv='\ufeff'+header+'\n'+rows.join('\n');
+  // 1. 下载到浏览器默认下载目录
+  const b=new Blob([csv],{type:'text/csv;charset=utf-8'});
+  const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=fileName;a.click();
+  // 2. 同时复制到剪贴板（可直接粘贴到Excel/微信/钉钉）
+  const text='镜头号\t镜头名称\t拍摄内容\t时长\t机位\t道具\t场景\t备注\n'+WF.shots.map(s=>[s.num,s.name,s.content,s.duration,s.camera,s.props,s.scene,s.notes].join('\t')).join('\n');
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(text).then(()=>{
+      toast('✅ 已导出：'+fileName+'（已下载到默认下载目录，表格内容已同时复制到剪贴板，可直接粘贴到Excel/微信/钉钉）');
+    }).catch(()=>{
+      toast('✅ 已导出：'+fileName+'（请在浏览器默认下载目录查找，Windows: C:\\Users\\用户名\\Downloads，macOS: ~/Downloads）');
+    });
+  }else{
+    toast('✅ 已导出：'+fileName+'（请在浏览器默认下载目录查找，Windows: C:\\Users\\用户名\\Downloads，macOS: ~/Downloads）');
+  }
+}
+
+/* ============ 拍摄→剪辑 ============ */
+function submitToEdit(){
+  WF.currentStep=4;saveWF();updateAllStatus();updateTopicLabels();
+  // 重新进入剪辑页时清空上一次的教程（分镜/脚本可能已变化）
+  WF.editTutorial=null;saveWF();
+  toast('已提交到剪辑');switchPage('edit');
+  // 自动生成剪映剪辑教程
+  generateJianyingTutorial();
+}
+/* ============ 剪辑后期：生成剪映剪辑教程 ============ */
+async function generateJianyingTutorial(){
+  if(!WF.shots.length){toast('请先在拍摄页生成分镜');return}
+  const area=document.getElementById('editTutorialArea');
+  area.innerHTML='<div style="color:var(--text-dim);font-size:13px;padding:30px;text-align:center"><span class="loading-dots"><span></span><span></span><span></span></span> AI 正在根据分镜与脚本生成剪映剪辑教程…</div>';
+  const s=WF.scripts[WF.selectedScript]||{};
+  const shots=(WF.shots||[]).map(sh=>`#${sh.num} ${sh.name}（${sh.duration}）：${sh.content}`).join('\n');
+  const sys=`你是一个专业的短视频剪辑导师，精通剪映（CapCut 国内版）的操作流程。用户提交了分镜脚本（含镜头名称、内容、时长）以及对应的脚本正文，需要你输出一份在剪映里把这些镜头剪成一个完整成片的【分步操作教程】，让用户能直接照着一步步操作。
+
+要求：
+1. 操作从"导入素材"开始，到"导出成片"结束，严格按时间先后排序。
+2. 每步具体到剪映入口路径（如"音频→音乐""音频→音效""贴纸→动画""文本→新建文本""转场""调节→变速/美颜"等）以及添加的对象。
+3. 必须覆盖：BGM 音乐（曲风/节奏建议）、音效、动画/特效、字幕（样式建议）、转场、节奏与变速、封面与导出参数（1080×1920，建议码率）。
+4. 结合分镜镜头顺序，给出"先加什么后加什么"的明确编排。
+5. 给出整体思路一句话。
+
+返回严格 JSON：
+{"summary":"整体剪辑思路(一句话)","steps":[{"step":1,"action":"步骤动作标题(如:导入素材并排序)","detail":"具体操作描述(可含剪映入口路径)","add":"此步骤添加的对象,如:BGM《xxx》轻快卡点 / 转场:叠化 / 动画:入场放大","tip":"实操小贴士"}]}
+至少 8 个步骤，step 从 1 递增。只返回 JSON，不要其他文字。`;
+  const userPrompt=`选题：${WF.topic||''}\n脚本标题：${s.title||''}\n脚本正文：${s.body||''}\n\n分镜（共 ${WF.shots.length} 个镜头）：\n${shots}`;
+  try{
+    const data=await callDeepSeek(sys,userPrompt);
+    WF.editTutorial=data;saveWF();
+    renderTutorial(data);
+    toast('剪映剪辑教程已生成 ✅');
+  }catch(e){
+    area.innerHTML=`<div style="color:var(--red);font-size:13px;padding:30px;text-align:center">生成失败：${e.message}</div>`;
+  }
+}
+function renderTutorial(data){
+  const steps=data.steps||[];
+  if(!steps.length){document.getElementById('editTutorialArea').innerHTML='<div style="color:var(--text-mute);font-size:13px;padding:30px;text-align:center">未生成步骤，请重试</div>';return;}
+  let html=`<div style="font-size:14px;color:var(--primary-2);font-weight:600;margin-bottom:14px;padding:12px 14px;background:rgba(124,92,255,0.08);border-radius:10px;border:1px solid rgba(124,92,255,0.2)">🎯 ${data.summary||'整体剪辑思路'}</div><div style="display:flex;flex-direction:column">`;
+  steps.forEach(st=>{
+    html+=`<div style="display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--border)">
+      <div style="flex-shrink:0;width:30px;height:30px;border-radius:50%;background:var(--grad);color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700">${st.step}</div>
+      <div style="flex:1;min-width:0">
+        <div style="font-size:14px;font-weight:600;margin-bottom:4px">${st.action}</div>
+        <div style="font-size:13px;color:var(--text-dim);line-height:1.7;margin-bottom:6px">${st.detail||''}</div>
+        ${st.add?`<div style="display:inline-block;font-size:11px;color:var(--cyan);background:rgba(34,211,238,0.1);border:1px solid rgba(34,211,238,0.25);border-radius:6px;padding:3px 8px;margin-bottom:6px">🎵 添加：${st.add}</div><br>`:''}
+        ${st.tip?`<div style="font-size:11px;color:var(--text-mute)">💡 ${st.tip}</div>`:''}
+      </div>
+    </div>`;
+  });
+  html+=`</div>`;
+  document.getElementById('editTutorialArea').innerHTML=html;
+}
+
+/* 剪辑→发布 */
+function submitToPublish(){WF.currentStep=5;saveWF();updateAllStatus();updateTopicLabels();toast('已提交到发布');switchPage('publish');}
+function goToReview(){WF.currentStep=6;saveWF();updateAllStatus();switchPage('review');}
+
+/* 发布 */
+const PP=[{n:'抖音',i:'🎵',c:true},{n:'小红书',i:'📕',c:true},{n:'B站',i:'📺',c:true},{n:'视频号',i:'📹',c:true}];
+const PLATFORM_LIMITS={'抖音':{body:1000,title:55},'小红书':{body:1000,title:20},'B站':{body:2000,title:80},'视频号':{body:1000,title:60}};
+function renderPlatforms(){document.getElementById('platformCheck').innerHTML=PP.map((p,i)=>`<div class="pc-item ${p.c?'checked':''}" onclick="toggleP(${i})"><span class="pico">${p.i}</span><span class="pname">${p.n}</span><span class="pcheck">${p.c?'✓':''}</span></div>`).join('');}
+function toggleP(i){PP[i].c=!PP[i].c;renderPlatforms()}
+
+/* AI 生成各平台文案：自动合规、重新撰写（不复制脚本正文） */
+async function publishAll(){
+  const sel=PP.filter(p=>p.c);
+  if(!sel.length){toast('请至少选择一个平台');return}
+  const cardArea=document.getElementById('copyCardArea');
+  cardArea.style.display='block';
+  cardArea.innerHTML='<div style="color:var(--text-dim);font-size:13px;padding:14px"><span class="loading-dots"><span></span><span></span><span></span></span> AI 正在为各平台生成合规发布文案…</div>';
+  const s=WF.scripts[WF.selectedScript]||{};
+  const limits=sel.map(p=>`${p.n}(标题≤${PLATFORM_LIMITS[p.n].title}字,正文≤${PLATFORM_LIMITS[p.n].body}字)`).join('；');
+  try{
+    const sys=`你是一个自媒体多平台运营专家。用户给出选题和脚本（仅作参考，不要直接复制脚本正文），请为每个平台【重新撰写】一份原创发布文案，并自动完成合规处理。
+
+硬性要求：
+1. 文案必须是重新撰写的内容，不得与脚本正文相同，可借鉴选题角度但表达要独立。
+2. 自动规避敏感词/违禁词（如"最""第一""国家级""绝对"等极限词），用合规表述替换。
+3. 严格遵守各平台字数限制：${limits}。正文不得超限，超限请自动精简。
+4. 适配各平台风格：抖音口语化强、小红书重情绪+emoji+分段、B站偏深度、视频号偏生活化。
+5. 每个平台返回 title / body / tags，不需要 url。
+
+返回严格 JSON：
+{"copies":[{"platform":"平台名","title":"标题(带emoji,吸引人,合规)","body":"正文(适配该平台风格,含换行,已自动合规处理)","tags":"#话题1 #话题2 #话题3"}]}
+只返回 JSON，不要其他文字。`;
+    const data=await callDeepSeek(sys,`选题：${WF.topic||''}\n脚本参考标题：${s.title||''}\n脚本参考正文（仅供参考，不要复制）：${(s.body||'').slice(0,300)}\n需要发布的平台：${sel.map(p=>p.n).join('、')}`);
+    const copies=data.copies||[];
+    if(!copies.length){cardArea.innerHTML='<div style="color:var(--text-dim);font-size:13px;padding:14px">未生成文案</div>';return;}
+    cardArea.innerHTML=`<div style="font-size:12px;color:var(--text-mute);margin-bottom:12px;padding:10px 12px;background:rgba(52,211,153,0.08);border:1px solid rgba(52,211,153,0.25);border-radius:8px">✅ 文案已自动完成敏感词规避与字数合规处理，可直接复制使用</div>`+copies.map((c,i)=>{
+      const pf=PP.find(p=>p.n===c.platform);
+      return `<div class="card" style="margin-bottom:12px">
+        <div style="display:flex;align-items:center;gap:8px;margin-bottom:8px"><span style="font-size:18px">${pf?pf.i:'📌'}</span><b style="font-size:14px">${c.platform}</b><span class="tag green" style="margin-left:auto">已合规</span><button class="btn btn-xs" style="color:var(--cyan)" onclick="copyText(\`${(c.title+'\\n\\n'+c.body+'\\n\\n'+c.tags).replace(/`/g,'\\`')}\`)">📋 复制</button></div>
+        <div style="font-size:13px;font-weight:600;margin-bottom:6px">${c.title}</div>
+        <div style="font-size:12px;color:var(--text-dim);white-space:pre-wrap;line-height:1.6;margin-bottom:6px">${c.body}</div>
+        <div style="font-size:11px;color:var(--primary-2);margin-bottom:10px">${c.tags}</div>
+        <button class="btn btn-sm" style="justify-content:center;width:100%;color:var(--green)" onclick="markPublished('${c.platform.replace(/'/g,"\\'")}')">✅ 标记已发布</button>
+      </div>`;
+    }).join('');
+    toast(`已生成 ${copies.length} 个平台合规文案`);
+  }catch(e){cardArea.innerHTML='<div style="color:var(--red);font-size:13px;padding:14px">生成失败：'+e.message+'</div>';}
+}
+function copyText(text){
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(()=>toast('已复制文案')).catch(()=>fallbackCopy(text));}
+  else fallbackCopy(text);
+}
+function fallbackCopy(text){
+  const ta=document.createElement('textarea');ta.value=text;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();
+  try{document.execCommand('copy');toast('已复制文案');}catch(e){toast('复制失败，请手动复制');}
+  document.body.removeChild(ta);
+}
+function markPublished(platform){
+  if(!WF.publishRecords)WF.publishRecords=[];
+  const time=new Date().toLocaleString('zh-CN',{hour12:false});
+  WF.publishRecords.push({t:WF.topic||'未命名',p:platform,time,s:'done'});
+  saveWF();renderPub();
+  toast(`${platform} 已标记为已发布 ✅`);
+}
+function renderPub(){
+  const records=WF.publishRecords||[];
+  if(!records.length){document.getElementById('pubBody').innerHTML='<tr><td colspan="4" style="text-align:center;color:var(--text-mute);padding:20px">暂无发布记录，生成文案并标记已发布后展示</td></tr>';return;}
+  document.getElementById('pubBody').innerHTML=records.map(r=>`<tr><td>${r.t}</td><td style="font-size:12px;color:var(--text-dim)">${r.p}</td><td style="font-size:12px;color:var(--text-dim)">${r.time}</td><td><span class="status ${r.s}">${r.s==='done'?'已发布':'定时中'}</span></td></tr>`).join('');
+}
+
+/* 复盘 */
+const REVIEW_PLATFORMS=['抖音','小红书','B站','视频号'];
+const REVIEW_DEFAULT={
+  '抖音':{read:42800,like:3620,fav:1820,hot:3},
+  '小红书':{read:18500,like:1240,fav:980,hot:2},
+  'B站':{read:9200,like:760,fav:430,hot:1},
+  '视频号':{read:5600,like:410,fav:220,hot:1}
+};
+let reviewCurTab='抖音';
+let charts={};
+function getReviewData(){
+  WF.reviewData=WF.reviewData||{};
+  REVIEW_PLATFORMS.forEach(p=>{if(!WF.reviewData[p])WF.reviewData[p]=JSON.parse(JSON.stringify(REVIEW_DEFAULT[p]));});
+  return WF.reviewData;
+}
+function renderReviewTabs(){
+  getReviewData();
+  document.getElementById('reviewTabs').innerHTML=REVIEW_PLATFORMS.map(p=>`<div class="pc-item ${p===reviewCurTab?'checked':''}" style="flex-direction:row;cursor:pointer" onclick="reviewSwitch('${p}')"><span class="pname">${p}</span></div>`).join('');
+  renderReviewStats();
+}
+function reviewSwitch(p){reviewCurTab=p;renderReviewTabs();}
+function renderReviewStats(){
+  const d=getReviewData()[reviewCurTab];
+  document.getElementById('reviewStats').innerHTML=`
+    <div class="stat"><div class="label">👁️ 阅读</div><div class="num">${d.read.toLocaleString()}</div></div>
+    <div class="stat"><div class="label">❤️ 点赞</div><div class="num">${d.like.toLocaleString()}</div></div>
+    <div class="stat"><div class="label">⭐ 收藏</div><div class="num">${d.fav.toLocaleString()}</div></div>
+    <div class="stat"><div class="label">🔥 爆款数</div><div class="num">${d.hot}</div></div>`;
+}
+function renderCharts(){
+  try{
+    const rd=getReviewData();
+    const b={textStyle:{color:'#9a98b0'},tooltip:{trigger:'axis',backgroundColor:'rgba(15,12,41,0.95)',borderColor:'rgba(124,92,255,0.3)',textStyle:{color:'#fff'}}};
+    const days=['一','二','三','四','五','六','日'];
+    const elTrend=document.getElementById('chartTrend');
+    if(elTrend){
+      charts.trend=echarts.init(elTrend);
+      const series=REVIEW_PLATFORMS.map((p,idx)=>({name:p,type:'line',smooth:true,data:days.map((_,i)=>Math.round(rd[p].read/7*(0.6+0.8*Math.abs(Math.sin(idx+i))))),itemStyle:{color:['#7c5cff','#f472b6','#22d3ee','#34d399'][idx]}}));
+      charts.trend.setOption({...b,grid:{left:40,right:20,top:30,bottom:30},xAxis:{type:'category',data:days,axisLine:{lineStyle:{color:'rgba(255,255,255,0.1)'}},axisLabel:{color:'#9a98b0'}},yAxis:{type:'value',splitLine:{lineStyle:{color:'rgba(255,255,255,0.05)'}},axisLabel:{color:'#9a98b0'}},series});
+    }
+    const elPie=document.getElementById('chartPie');
+    if(elPie){
+      charts.pie=echarts.init(elPie);
+      const pieColors={'抖音':'#7c5cff','小红书':'#f472b6','B站':'#22d3ee','视频号':'#34d399'};
+      const pieData=REVIEW_PLATFORMS.map(p=>({value:rd[p].read,name:p,itemStyle:{color:pieColors[p]}}));
+      charts.pie.setOption({
+        tooltip:{trigger:'item',backgroundColor:'rgba(15,12,41,0.95)',borderColor:'rgba(124,92,255,0.3)',textStyle:{color:'#fff'}},
+        series:[{type:'pie',radius:['40%','70%'],center:['50%','45%'],itemStyle:{borderColor:'rgba(15,12,41,0.8)',borderWidth:2},label:{color:'#9a98b0',formatter:'{b}: {d}%'},data:pieData}]
+      });
+    }
+  }catch(e){}
+}
+async function genAIAnalysis(){
+  const body=document.getElementById('aiAdviceBody');
+  body.innerHTML='<ul><li><span class="loading-dots"><span></span><span></span><span></span></span> AI正在分析本次数据…</li></ul>';
+  const rd=getReviewData();
+  const summary=REVIEW_PLATFORMS.map(p=>`${p}: 阅读${rd[p].read}, 点赞${rd[p].like}, 收藏${rd[p].fav}, 爆款${rd[p].hot}`).join('；');
+  try{
+    const sys=`你是一个自媒体数据分析专家。基于各平台数据，给出优缺点分析和下次调整方向。返回严格JSON格式：{"strengths":["优点1","优点2"],"weaknesses":["缺点1"],"reasons_good":"数据好的原因","reasons_bad":"数据不理想的原因","next_steps":["调整方向1","方向2"]}。只返回JSON，不要其他文字。`;
+    const data=await callDeepSeek(sys,`本期各平台数据：${summary}`);
+    body.innerHTML=`
+      <div style="font-size:13px;color:var(--green);font-weight:600;margin-bottom:6px">✅ 优点</div>
+      <ul>${(data.strengths||[]).map(s=>`<li>${s}</li>`).join('')}</ul>
+      <div style="font-size:13px;color:var(--red);font-weight:600;margin:10px 0 6px">⚠️ 不足</div>
+      <ul>${(data.weaknesses||[]).map(s=>`<li>${s}</li>`).join('')}</ul>
+      <div style="font-size:12px;color:var(--text-dim);line-height:1.7;margin-top:8px">📈 数据好原因：${data.reasons_good||'—'}<br>📉 待改进原因：${data.reasons_bad||'—'}</div>
+      <div style="font-size:13px;color:var(--cyan);font-weight:600;margin:10px 0 6px">🎯 下次调整方向</div>
+      <ul>${(data.next_steps||[]).map(s=>`<li>${s}</li>`).join('')}</ul>`;
+    toast('AI分析已生成');
+  }catch(e){body.innerHTML='<ul><li style="color:var(--red)">分析失败：'+e.message+'</li></ul>';}
+}
+/* 手动录入数据 */
+function openManualData(){
+  const rd=getReviewData();
+  document.getElementById('manualDataBody').innerHTML=REVIEW_PLATFORMS.map(p=>`
+    <div style="margin-bottom:14px;border:1px solid var(--border);border-radius:10px;padding:12px">
+      <div style="font-weight:600;margin-bottom:8px">${p}</div>
+      <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:8px">
+        <label style="font-size:11px;color:var(--text-dim)">阅读<input id="md_${p}_read" value="${rd[p].read}" style="width:100%;margin-top:4px;background:rgba(255,255,255,0.05);border:1px solid var(--border);border-radius:8px;padding:8px;font-size:13px;color:var(--text)"></label>
+        <label style="font-size:11px;color:var(--text-dim)">点赞<input id="md_${p}_like" value="${rd[p].like}" style="width:100%;margin-top:4px;background:rgba(255,255,255,0.05);border:1px solid var(--border);border-radius:8px;padding:8px;font-size:13px;color:var(--text)"></label>
+        <label style="font-size:11px;color:var(--text-dim)">收藏<input id="md_${p}_fav" value="${rd[p].fav}" style="width:100%;margin-top:4px;background:rgba(255,255,255,0.05);border:1px solid var(--border);border-radius:8px;padding:8px;font-size:13px;color:var(--text)"></label>
+        <label style="font-size:11px;color:var(--text-dim)">爆款数<input id="md_${p}_hot" value="${rd[p].hot}" style="width:100%;margin-top:4px;background:rgba(255,255,255,0.05);border:1px solid var(--border);border-radius:8px;padding:8px;font-size:13px;color:var(--text)"></label>
+      </div>
+    </div>`).join('');
+  document.getElementById('manualDataModal').style.display='flex';
+}
+function saveManualData(){
+  const rd=getReviewData();
+  REVIEW_PLATFORMS.forEach(p=>{
+    rd[p]={read:Math.max(0,parseInt(document.getElementById('md_'+p+'_read').value)||0),
+      like:Math.max(0,parseInt(document.getElementById('md_'+p+'_like').value)||0),
+      fav:Math.max(0,parseInt(document.getElementById('md_'+p+'_fav').value)||0),
+      hot:Math.max(0,parseInt(document.getElementById('md_'+p+'_hot').value)||0)};
+  });
+  WF.reviewData=rd;saveWF();
+  closeManualData();
+  renderReviewTabs();renderCharts();
+  toast('数据已保存并展示 ✅');
+}
+function closeManualData(){document.getElementById('manualDataModal').style.display='none';}
+function exportCSV(){
+  const rd=getReviewData();
+  const csv='\ufeff平台,阅读,点赞,收藏,爆款数\n'+REVIEW_PLATFORMS.map(p=>`${p},${rd[p].read},${rd[p].like},${rd[p].fav},${rd[p].hot}`).join('\n');
+  const b=new Blob([csv],{type:'text/csv;charset=utf-8'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='数据报表.csv';a.click();toast('已导出');
+}
+
+/* 状态 */
+function updateAllStatus(){
+  const pages=['inspire','script','shoot','edit','publish','review'];
+  const activePage=document.querySelector('.page.active');
+  const curName=activePage?activePage.id.replace('page-',''):'';
+  pages.forEach((p,i)=>{
+    const dot=document.getElementById('dot-'+p);if(!dot)return;
+    dot.className='status-dot';
+    if(i+1<WF.currentStep)dot.classList.add('ready');
+    else if(i+1===WF.currentStep)dot.classList.add('active-step');
+    const flow=document.getElementById('flow-'+p);
+    if(flow){
+      // 面包屑：当前页面高亮，其他暗色
+      if(p===curName){
+        flow.classList.add('active');
+        flow.style.color='var(--primary-2)';
+        flow.style.fontWeight='600';
+      }else{
+        flow.classList.remove('active');
+        flow.style.color='var(--text-mute)';
+        flow.style.fontWeight='400';
+      }
+    }
+  });
+}
+function updateTopicLabels(){
+  const l=WF.topic||'等待上级页面提交…';
+  ['scriptTopicLabel','shootTopicLabel','editTopicLabel','pubTopicLabel'].forEach(id=>{const el=document.getElementById(id);if(el)el.textContent=l;});
+}
+
+/* 导航 */
+function switchPage(name){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.getElementById('page-'+name).classList.add('active');
+  document.querySelectorAll('.nav-item').forEach(n=>n.classList.toggle('active',n.dataset.page===name));
+  document.querySelectorAll('.mt-item').forEach(n=>n.classList.toggle('active',n.dataset.page===name));
+  document.getElementById('pageTitle').textContent=PAGE_TITLES[name];
+  document.getElementById('content').scrollTop=0;
+  localStorage.setItem('creator_hub_page',name); // 保存当前页面
+  updateAllStatus(); // 刷新面包屑高亮
+  if(name==='script')renderScriptCards();
+  if(name==='shoot'&&WF.shots.length){renderShotTable({shots:WF.shots,total_shots:WF.shots.length,estimated_duration:'',props_checklist:[]});}
+  if(name==='edit'){if(WF.editTutorial)renderTutorial(WF.editTutorial);}
+  if(name==='review'){renderReviewTabs();renderCharts();setTimeout(()=>Object.values(charts).forEach(c=>c&&c.resize()),100);}
+}
+document.getElementById('nav').addEventListener('click',e=>{const item=e.target.closest('.nav-item');if(item)switchPage(item.dataset.page);});
+document.getElementById('mobileTab').addEventListener('click',e=>{const item=e.target.closest('.mt-item');if(item)switchPage(item.dataset.page);});
+
+let tt;function toast(m){const t=document.getElementById('toast');t.textContent=m;t.classList.add('show');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('show'),2200);}
+
+/* 初始化 */
+loadWF(); // 从 localStorage 恢复状态
+renderPlatforms();renderPub();renderCharts();updateAllStatus();updateTopicLabels();
+// 恢复后刷新界面
+if(WF.topic){
+  document.getElementById('inspireSelectedLabel').textContent=`选题：${WF.topic}`;
+  if(WF.topic)document.getElementById('customTopic').value=WF.topic;
+}
+if(WF.scripts.length){
+  document.getElementById('scriptGenStatus').style.display='block';
+  document.getElementById('scriptGenStatus').innerHTML=`✅ 已生成 ${WF.scripts.length} 版脚本方案，<a href="javascript:switchPage('script')" style="color:var(--cyan)">点击查看</a>`;
+  renderScriptCards();
+}
+if(WF.shots.length){
+  // 恢复分镜表
+  renderShotTable({shots:WF.shots,total_shots:WF.shots.length,estimated_duration:WF.estimatedDuration||'',props_checklist:WF.propsChecklist||[]});
+}
+// 恢复到上次操作的页面
+const savedPage=localStorage.getItem('creator_hub_page');
+if(savedPage){
+  switchPage(savedPage);
+}else{
+  const stepPages={1:'inspire',2:'script',3:'shoot',4:'edit',5:'publish',6:'review'};
+  if(WF.currentStep>1&&stepPages[WF.currentStep]){
+    switchPage(stepPages[WF.currentStep]);
+  }
+}
+// 页面加载时检查 API Key
+if(!localStorage.getItem('deepseek_apikey')){
+  setTimeout(()=>openApiKeyModal(),500);
+}
+// 草稿提示
+if(WF.draftSaved&&WF.topic){
+  setTimeout(()=>toast('💾 发现未完成的草稿，已为你恢复'),800);
+}
+window.addEventListener('resize',()=>Object.values(charts).forEach(c=>c&&c.resize()));
+</script>
+      <!-- 脚本AI对话调整弹窗 -->
+      <div id="scriptChatModal" style="display:none;position:fixed;top:0;left:0;width:100vw;height:100vh;height:100dvh;z-index:99999;background:rgba(0,0,0,0.85);backdrop-filter:blur(4px);align-items:flex-start;justify-content:center;padding:0">
+        <div style="background:var(--panel-solid);border:1px solid var(--border);border-radius:0;max-width:600px;width:100%;height:100vh;height:100dvh;position:relative;box-shadow:0 20px 60px rgba(0,0,0,0.5)">
+          <div style="padding:calc(16px + env(safe-area-inset-top)) 20px 16px;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:10px">
+            <span style="font-size:18px">💬</span>
+            <b>AI 对话调整脚本</b>
+            <span class="tag green" style="margin-left:auto">DeepSeek</span>
+            <button onclick="closeScriptChat()" style="font-size:20px;opacity:.5;cursor:pointer">✕</button>
+          </div>
+          <div id="scriptChatMessages" style="position:absolute;left:0;right:0;top:62px;bottom:92px;overflow-y:auto;padding:16px 16px 20px;-webkit-overflow-scrolling:touch">
+            <div id="scriptChatWelcome" style="background:rgba(124,92,255,0.08);border-radius:10px;padding:12px;margin-bottom:10px;font-size:12px;color:var(--text-dim);line-height:1.6">
+              🤖 你好！我已读取你选定的脚本。你可以告诉我想要怎么调整，比如：<br>
+              • "把语气改得更活泼一点"<br>
+              • "正文太长了，精简到200字"<br>
+              • "增加一个具体的案例"<br>
+              • "标题不够吸引人，帮我想5个更好的"
+            </div>
+          </div>
+          <div style="position:absolute;left:0;right:0;bottom:0;border-top:1px solid var(--border);padding:10px 16px;padding-bottom:calc(10px + env(safe-area-inset-bottom));display:flex;gap:8px;flex-wrap:wrap">
+            <input id="scriptChatInput" placeholder="输入修改意见…" style="flex:1;min-width:120px;background:rgba(255,255,255,0.05);border:1px solid var(--border);border-radius:8px;padding:10px 12px;outline:none;font-size:13px;color:var(--text)" onkeydown="if(event.key==='Enter')sendScriptChat()">
+            <button class="btn-primary btn btn-sm" onclick="sendScriptChat()">发送</button>
+            <button class="btn btn-sm" style="color:var(--green);border-color:rgba(52,211,153,0.3);background:rgba(52,211,153,0.08)" onclick="applyScriptChatChanges()">✅应用</button>
+            <button class="btn btn-sm" onclick="closeScriptChat()">关闭</button>
+          </div>
+        </div>
+      </div>
+</body>
+</html>
